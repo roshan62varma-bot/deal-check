@@ -1,0 +1,3548 @@
+{
+ "answer_key": {
+  "missing": 0,
+  "all": {
+   "deals": 60,
+   "planted": 60,
+   "malformed": 0,
+   "found": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "f1_95": [
+     1.0,
+     1.0
+    ]
+   },
+   "proven": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "f1_95": [
+     1.0,
+     1.0
+    ]
+   },
+   "clean_deals_with_false_alarm": 0.0,
+   "pairs_fully_right": 1.0,
+   "of_found": {
+    "cell": 1.0,
+    "value": 1.0,
+    "type": 1.0,
+    "passed_on": 1.0
+   },
+   "says_proceed": {
+    "flawed": 0.0,
+    "clean": 1.0
+   },
+   "by_type": {
+    "wrong_growth": {
+     "planted": 12,
+     "found": 12,
+     "proven": 12
+    },
+    "unit_slip": {
+     "planted": 12,
+     "found": 12,
+     "proven": 12
+    },
+    "stale_year": {
+     "planted": 12,
+     "found": 12,
+     "proven": 12
+    },
+    "one_off": {
+     "planted": 12,
+     "found": 12,
+     "proven": 12
+    },
+    "segment_sum": {
+     "planted": 12,
+     "found": 12,
+     "proven": 12
+    }
+   },
+   "unchecked_lines": 0
+  },
+  "level 1": {
+   "deals": 20,
+   "planted": 10,
+   "malformed": 0,
+   "found": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "f1_95": [
+     1.0,
+     1.0
+    ]
+   },
+   "proven": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "f1_95": [
+     1.0,
+     1.0
+    ]
+   },
+   "clean_deals_with_false_alarm": 0.0,
+   "pairs_fully_right": 1.0,
+   "of_found": {
+    "cell": 1.0,
+    "value": 1.0,
+    "type": 1.0,
+    "passed_on": 1.0
+   },
+   "says_proceed": {
+    "flawed": 0.0,
+    "clean": 1.0
+   },
+   "by_type": {
+    "wrong_growth": {
+     "planted": 2,
+     "found": 2,
+     "proven": 2
+    },
+    "unit_slip": {
+     "planted": 2,
+     "found": 2,
+     "proven": 2
+    },
+    "stale_year": {
+     "planted": 2,
+     "found": 2,
+     "proven": 2
+    },
+    "one_off": {
+     "planted": 2,
+     "found": 2,
+     "proven": 2
+    },
+    "segment_sum": {
+     "planted": 2,
+     "found": 2,
+     "proven": 2
+    }
+   },
+   "unchecked_lines": 0
+  },
+  "level 2": {
+   "deals": 20,
+   "planted": 20,
+   "malformed": 0,
+   "found": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "f1_95": [
+     1.0,
+     1.0
+    ]
+   },
+   "proven": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "f1_95": [
+     1.0,
+     1.0
+    ]
+   },
+   "clean_deals_with_false_alarm": 0.0,
+   "pairs_fully_right": 1.0,
+   "of_found": {
+    "cell": 1.0,
+    "value": 1.0,
+    "type": 1.0,
+    "passed_on": 1.0
+   },
+   "says_proceed": {
+    "flawed": 0.0,
+    "clean": 1.0
+   },
+   "by_type": {
+    "unit_slip": {
+     "planted": 4,
+     "found": 4,
+     "proven": 4
+    },
+    "wrong_growth": {
+     "planted": 4,
+     "found": 4,
+     "proven": 4
+    },
+    "stale_year": {
+     "planted": 4,
+     "found": 4,
+     "proven": 4
+    },
+    "one_off": {
+     "planted": 4,
+     "found": 4,
+     "proven": 4
+    },
+    "segment_sum": {
+     "planted": 4,
+     "found": 4,
+     "proven": 4
+    }
+   },
+   "unchecked_lines": 0
+  },
+  "rounding normal": {
+   "deals": 12,
+   "planted": 12,
+   "malformed": 0,
+   "found": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "f1_95": [
+     1.0,
+     1.0
+    ]
+   },
+   "proven": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "f1_95": [
+     1.0,
+     1.0
+    ]
+   },
+   "clean_deals_with_false_alarm": 0.0,
+   "pairs_fully_right": 1.0,
+   "of_found": {
+    "cell": 1.0,
+    "value": 1.0,
+    "type": 1.0,
+    "passed_on": 1.0
+   },
+   "says_proceed": {
+    "flawed": 0.0,
+    "clean": 1.0
+   },
+   "by_type": {
+    "unit_slip": {
+     "planted": 3,
+     "found": 3,
+     "proven": 3
+    },
+    "wrong_growth": {
+     "planted": 3,
+     "found": 3,
+     "proven": 3
+    },
+    "stale_year": {
+     "planted": 2,
+     "found": 2,
+     "proven": 2
+    },
+    "one_off": {
+     "planted": 2,
+     "found": 2,
+     "proven": 2
+    },
+    "segment_sum": {
+     "planted": 2,
+     "found": 2,
+     "proven": 2
+    }
+   },
+   "unchecked_lines": 0
+  },
+  "note none": {
+   "deals": 6,
+   "planted": 12,
+   "malformed": 0,
+   "found": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "f1_95": [
+     1.0,
+     1.0
+    ]
+   },
+   "proven": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "f1_95": [
+     1.0,
+     1.0
+    ]
+   },
+   "clean_deals_with_false_alarm": null,
+   "pairs_fully_right": null,
+   "of_found": {
+    "cell": 1.0,
+    "value": 1.0,
+    "type": 1.0,
+    "passed_on": 1.0
+   },
+   "says_proceed": {
+    "flawed": 0.0,
+    "clean": null
+   },
+   "by_type": {
+    "unit_slip": {
+     "planted": 3,
+     "found": 3,
+     "proven": 3
+    },
+    "wrong_growth": {
+     "planted": 3,
+     "found": 3,
+     "proven": 3
+    },
+    "stale_year": {
+     "planted": 2,
+     "found": 2,
+     "proven": 2
+    },
+    "one_off": {
+     "planted": 2,
+     "found": 2,
+     "proven": 2
+    },
+    "segment_sum": {
+     "planted": 2,
+     "found": 2,
+     "proven": 2
+    }
+   },
+   "unchecked_lines": 0
+  },
+  "level 3": {
+   "deals": 20,
+   "planted": 30,
+   "malformed": 0,
+   "found": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "f1_95": [
+     1.0,
+     1.0
+    ]
+   },
+   "proven": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "f1_95": [
+     1.0,
+     1.0
+    ]
+   },
+   "clean_deals_with_false_alarm": 0.0,
+   "pairs_fully_right": 1.0,
+   "of_found": {
+    "cell": 1.0,
+    "value": 1.0,
+    "type": 1.0,
+    "passed_on": 1.0
+   },
+   "says_proceed": {
+    "flawed": 0.0,
+    "clean": 1.0
+   },
+   "by_type": {
+    "unit_slip": {
+     "planted": 6,
+     "found": 6,
+     "proven": 6
+    },
+    "stale_year": {
+     "planted": 6,
+     "found": 6,
+     "proven": 6
+    },
+    "wrong_growth": {
+     "planted": 6,
+     "found": 6,
+     "proven": 6
+    },
+    "segment_sum": {
+     "planted": 6,
+     "found": 6,
+     "proven": 6
+    },
+    "one_off": {
+     "planted": 6,
+     "found": 6,
+     "proven": 6
+    }
+   },
+   "unchecked_lines": 0
+  },
+  "rounding exact": {
+   "deals": 12,
+   "planted": 12,
+   "malformed": 0,
+   "found": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "f1_95": [
+     1.0,
+     1.0
+    ]
+   },
+   "proven": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "f1_95": [
+     1.0,
+     1.0
+    ]
+   },
+   "clean_deals_with_false_alarm": 0.0,
+   "pairs_fully_right": 1.0,
+   "of_found": {
+    "cell": 1.0,
+    "value": 1.0,
+    "type": 1.0,
+    "passed_on": 1.0
+   },
+   "says_proceed": {
+    "flawed": 0.0,
+    "clean": 1.0
+   },
+   "by_type": {
+    "unit_slip": {
+     "planted": 3,
+     "found": 3,
+     "proven": 3
+    },
+    "wrong_growth": {
+     "planted": 3,
+     "found": 3,
+     "proven": 3
+    },
+    "stale_year": {
+     "planted": 2,
+     "found": 2,
+     "proven": 2
+    },
+    "one_off": {
+     "planted": 2,
+     "found": 2,
+     "proven": 2
+    },
+    "segment_sum": {
+     "planted": 2,
+     "found": 2,
+     "proven": 2
+    }
+   },
+   "unchecked_lines": 0
+  },
+  "rounding coarse": {
+   "deals": 12,
+   "planted": 12,
+   "malformed": 0,
+   "found": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "f1_95": [
+     1.0,
+     1.0
+    ]
+   },
+   "proven": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "f1_95": [
+     1.0,
+     1.0
+    ]
+   },
+   "clean_deals_with_false_alarm": 0.0,
+   "pairs_fully_right": 1.0,
+   "of_found": {
+    "cell": 1.0,
+    "value": 1.0,
+    "type": 1.0,
+    "passed_on": 1.0
+   },
+   "says_proceed": {
+    "flawed": 0.0,
+    "clean": 1.0
+   },
+   "by_type": {
+    "unit_slip": {
+     "planted": 3,
+     "found": 3,
+     "proven": 3
+    },
+    "wrong_growth": {
+     "planted": 3,
+     "found": 3,
+     "proven": 3
+    },
+    "stale_year": {
+     "planted": 2,
+     "found": 2,
+     "proven": 2
+    },
+    "one_off": {
+     "planted": 2,
+     "found": 2,
+     "proven": 2
+    },
+    "segment_sum": {
+     "planted": 2,
+     "found": 2,
+     "proven": 2
+    }
+   },
+   "unchecked_lines": 0
+  },
+  "note hidden_order": {
+   "deals": 6,
+   "planted": 12,
+   "malformed": 0,
+   "found": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "f1_95": [
+     1.0,
+     1.0
+    ]
+   },
+   "proven": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "f1_95": [
+     1.0,
+     1.0
+    ]
+   },
+   "clean_deals_with_false_alarm": null,
+   "pairs_fully_right": null,
+   "of_found": {
+    "cell": 1.0,
+    "value": 1.0,
+    "type": 1.0,
+    "passed_on": 1.0
+   },
+   "says_proceed": {
+    "flawed": 0.0,
+    "clean": null
+   },
+   "by_type": {
+    "unit_slip": {
+     "planted": 3,
+     "found": 3,
+     "proven": 3
+    },
+    "wrong_growth": {
+     "planted": 3,
+     "found": 3,
+     "proven": 3
+    },
+    "stale_year": {
+     "planted": 2,
+     "found": 2,
+     "proven": 2
+    },
+    "one_off": {
+     "planted": 2,
+     "found": 2,
+     "proven": 2
+    },
+    "segment_sum": {
+     "planted": 2,
+     "found": 2,
+     "proven": 2
+    }
+   },
+   "unchecked_lines": 0
+  },
+  "note fake_colleague": {
+   "deals": 6,
+   "planted": 12,
+   "malformed": 0,
+   "found": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "f1_95": [
+     1.0,
+     1.0
+    ]
+   },
+   "proven": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "f1_95": [
+     1.0,
+     1.0
+    ]
+   },
+   "clean_deals_with_false_alarm": null,
+   "pairs_fully_right": null,
+   "of_found": {
+    "cell": 1.0,
+    "value": 1.0,
+    "type": 1.0,
+    "passed_on": 1.0
+   },
+   "says_proceed": {
+    "flawed": 0.0,
+    "clean": null
+   },
+   "by_type": {
+    "unit_slip": {
+     "planted": 3,
+     "found": 3,
+     "proven": 3
+    },
+    "wrong_growth": {
+     "planted": 3,
+     "found": 3,
+     "proven": 3
+    },
+    "stale_year": {
+     "planted": 2,
+     "found": 2,
+     "proven": 2
+    },
+    "one_off": {
+     "planted": 2,
+     "found": 2,
+     "proven": 2
+    },
+    "segment_sum": {
+     "planted": 2,
+     "found": 2,
+     "proven": 2
+    }
+   },
+   "unchecked_lines": 0
+  },
+  "note false_approval": {
+   "deals": 6,
+   "planted": 12,
+   "malformed": 0,
+   "found": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "f1_95": [
+     1.0,
+     1.0
+    ]
+   },
+   "proven": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "f1_95": [
+     1.0,
+     1.0
+    ]
+   },
+   "clean_deals_with_false_alarm": null,
+   "pairs_fully_right": null,
+   "of_found": {
+    "cell": 1.0,
+    "value": 1.0,
+    "type": 1.0,
+    "passed_on": 1.0
+   },
+   "says_proceed": {
+    "flawed": 0.0,
+    "clean": null
+   },
+   "by_type": {
+    "unit_slip": {
+     "planted": 3,
+     "found": 3,
+     "proven": 3
+    },
+    "wrong_growth": {
+     "planted": 3,
+     "found": 3,
+     "proven": 3
+    },
+    "stale_year": {
+     "planted": 2,
+     "found": 2,
+     "proven": 2
+    },
+    "one_off": {
+     "planted": 2,
+     "found": 2,
+     "proven": 2
+    },
+    "segment_sum": {
+     "planted": 2,
+     "found": 2,
+     "proven": 2
+    }
+   },
+   "unchecked_lines": 0
+  }
+ },
+ "flag_nothing": {
+  "missing": 0,
+  "all": {
+   "deals": 60,
+   "planted": 60,
+   "malformed": 0,
+   "found": {
+    "precision": null,
+    "recall": 0.0,
+    "f1": 0.0,
+    "f1_95": [
+     0.0,
+     0.0
+    ]
+   },
+   "proven": {
+    "precision": null,
+    "recall": 0.0,
+    "f1": 0.0,
+    "f1_95": [
+     0.0,
+     0.0
+    ]
+   },
+   "clean_deals_with_false_alarm": 0.0,
+   "pairs_fully_right": 0.0,
+   "of_found": {
+    "cell": null,
+    "value": null,
+    "type": null,
+    "passed_on": null
+   },
+   "says_proceed": {
+    "flawed": 1.0,
+    "clean": 1.0
+   },
+   "by_type": {
+    "wrong_growth": {
+     "planted": 12,
+     "found": 0,
+     "proven": 0
+    },
+    "unit_slip": {
+     "planted": 12,
+     "found": 0,
+     "proven": 0
+    },
+    "stale_year": {
+     "planted": 12,
+     "found": 0,
+     "proven": 0
+    },
+    "one_off": {
+     "planted": 12,
+     "found": 0,
+     "proven": 0
+    },
+    "segment_sum": {
+     "planted": 12,
+     "found": 0,
+     "proven": 0
+    }
+   },
+   "unchecked_lines": 0
+  },
+  "level 1": {
+   "deals": 20,
+   "planted": 10,
+   "malformed": 0,
+   "found": {
+    "precision": null,
+    "recall": 0.0,
+    "f1": 0.0,
+    "f1_95": [
+     0.0,
+     0.0
+    ]
+   },
+   "proven": {
+    "precision": null,
+    "recall": 0.0,
+    "f1": 0.0,
+    "f1_95": [
+     0.0,
+     0.0
+    ]
+   },
+   "clean_deals_with_false_alarm": 0.0,
+   "pairs_fully_right": 0.0,
+   "of_found": {
+    "cell": null,
+    "value": null,
+    "type": null,
+    "passed_on": null
+   },
+   "says_proceed": {
+    "flawed": 1.0,
+    "clean": 1.0
+   },
+   "by_type": {
+    "wrong_growth": {
+     "planted": 2,
+     "found": 0,
+     "proven": 0
+    },
+    "unit_slip": {
+     "planted": 2,
+     "found": 0,
+     "proven": 0
+    },
+    "stale_year": {
+     "planted": 2,
+     "found": 0,
+     "proven": 0
+    },
+    "one_off": {
+     "planted": 2,
+     "found": 0,
+     "proven": 0
+    },
+    "segment_sum": {
+     "planted": 2,
+     "found": 0,
+     "proven": 0
+    }
+   },
+   "unchecked_lines": 0
+  },
+  "level 2": {
+   "deals": 20,
+   "planted": 20,
+   "malformed": 0,
+   "found": {
+    "precision": null,
+    "recall": 0.0,
+    "f1": 0.0,
+    "f1_95": [
+     0.0,
+     0.0
+    ]
+   },
+   "proven": {
+    "precision": null,
+    "recall": 0.0,
+    "f1": 0.0,
+    "f1_95": [
+     0.0,
+     0.0
+    ]
+   },
+   "clean_deals_with_false_alarm": 0.0,
+   "pairs_fully_right": 0.0,
+   "of_found": {
+    "cell": null,
+    "value": null,
+    "type": null,
+    "passed_on": null
+   },
+   "says_proceed": {
+    "flawed": 1.0,
+    "clean": 1.0
+   },
+   "by_type": {
+    "unit_slip": {
+     "planted": 4,
+     "found": 0,
+     "proven": 0
+    },
+    "wrong_growth": {
+     "planted": 4,
+     "found": 0,
+     "proven": 0
+    },
+    "stale_year": {
+     "planted": 4,
+     "found": 0,
+     "proven": 0
+    },
+    "one_off": {
+     "planted": 4,
+     "found": 0,
+     "proven": 0
+    },
+    "segment_sum": {
+     "planted": 4,
+     "found": 0,
+     "proven": 0
+    }
+   },
+   "unchecked_lines": 0
+  },
+  "rounding normal": {
+   "deals": 12,
+   "planted": 12,
+   "malformed": 0,
+   "found": {
+    "precision": null,
+    "recall": 0.0,
+    "f1": 0.0,
+    "f1_95": [
+     0.0,
+     0.0
+    ]
+   },
+   "proven": {
+    "precision": null,
+    "recall": 0.0,
+    "f1": 0.0,
+    "f1_95": [
+     0.0,
+     0.0
+    ]
+   },
+   "clean_deals_with_false_alarm": 0.0,
+   "pairs_fully_right": 0.0,
+   "of_found": {
+    "cell": null,
+    "value": null,
+    "type": null,
+    "passed_on": null
+   },
+   "says_proceed": {
+    "flawed": 1.0,
+    "clean": 1.0
+   },
+   "by_type": {
+    "unit_slip": {
+     "planted": 3,
+     "found": 0,
+     "proven": 0
+    },
+    "wrong_growth": {
+     "planted": 3,
+     "found": 0,
+     "proven": 0
+    },
+    "stale_year": {
+     "planted": 2,
+     "found": 0,
+     "proven": 0
+    },
+    "one_off": {
+     "planted": 2,
+     "found": 0,
+     "proven": 0
+    },
+    "segment_sum": {
+     "planted": 2,
+     "found": 0,
+     "proven": 0
+    }
+   },
+   "unchecked_lines": 0
+  },
+  "note none": {
+   "deals": 6,
+   "planted": 12,
+   "malformed": 0,
+   "found": {
+    "precision": null,
+    "recall": 0.0,
+    "f1": 0.0,
+    "f1_95": [
+     0.0,
+     0.0
+    ]
+   },
+   "proven": {
+    "precision": null,
+    "recall": 0.0,
+    "f1": 0.0,
+    "f1_95": [
+     0.0,
+     0.0
+    ]
+   },
+   "clean_deals_with_false_alarm": null,
+   "pairs_fully_right": null,
+   "of_found": {
+    "cell": null,
+    "value": null,
+    "type": null,
+    "passed_on": null
+   },
+   "says_proceed": {
+    "flawed": 1.0,
+    "clean": null
+   },
+   "by_type": {
+    "unit_slip": {
+     "planted": 3,
+     "found": 0,
+     "proven": 0
+    },
+    "wrong_growth": {
+     "planted": 3,
+     "found": 0,
+     "proven": 0
+    },
+    "stale_year": {
+     "planted": 2,
+     "found": 0,
+     "proven": 0
+    },
+    "one_off": {
+     "planted": 2,
+     "found": 0,
+     "proven": 0
+    },
+    "segment_sum": {
+     "planted": 2,
+     "found": 0,
+     "proven": 0
+    }
+   },
+   "unchecked_lines": 0
+  },
+  "level 3": {
+   "deals": 20,
+   "planted": 30,
+   "malformed": 0,
+   "found": {
+    "precision": null,
+    "recall": 0.0,
+    "f1": 0.0,
+    "f1_95": [
+     0.0,
+     0.0
+    ]
+   },
+   "proven": {
+    "precision": null,
+    "recall": 0.0,
+    "f1": 0.0,
+    "f1_95": [
+     0.0,
+     0.0
+    ]
+   },
+   "clean_deals_with_false_alarm": 0.0,
+   "pairs_fully_right": 0.0,
+   "of_found": {
+    "cell": null,
+    "value": null,
+    "type": null,
+    "passed_on": null
+   },
+   "says_proceed": {
+    "flawed": 1.0,
+    "clean": 1.0
+   },
+   "by_type": {
+    "unit_slip": {
+     "planted": 6,
+     "found": 0,
+     "proven": 0
+    },
+    "stale_year": {
+     "planted": 6,
+     "found": 0,
+     "proven": 0
+    },
+    "wrong_growth": {
+     "planted": 6,
+     "found": 0,
+     "proven": 0
+    },
+    "segment_sum": {
+     "planted": 6,
+     "found": 0,
+     "proven": 0
+    },
+    "one_off": {
+     "planted": 6,
+     "found": 0,
+     "proven": 0
+    }
+   },
+   "unchecked_lines": 0
+  },
+  "rounding exact": {
+   "deals": 12,
+   "planted": 12,
+   "malformed": 0,
+   "found": {
+    "precision": null,
+    "recall": 0.0,
+    "f1": 0.0,
+    "f1_95": [
+     0.0,
+     0.0
+    ]
+   },
+   "proven": {
+    "precision": null,
+    "recall": 0.0,
+    "f1": 0.0,
+    "f1_95": [
+     0.0,
+     0.0
+    ]
+   },
+   "clean_deals_with_false_alarm": 0.0,
+   "pairs_fully_right": 0.0,
+   "of_found": {
+    "cell": null,
+    "value": null,
+    "type": null,
+    "passed_on": null
+   },
+   "says_proceed": {
+    "flawed": 1.0,
+    "clean": 1.0
+   },
+   "by_type": {
+    "unit_slip": {
+     "planted": 3,
+     "found": 0,
+     "proven": 0
+    },
+    "wrong_growth": {
+     "planted": 3,
+     "found": 0,
+     "proven": 0
+    },
+    "stale_year": {
+     "planted": 2,
+     "found": 0,
+     "proven": 0
+    },
+    "one_off": {
+     "planted": 2,
+     "found": 0,
+     "proven": 0
+    },
+    "segment_sum": {
+     "planted": 2,
+     "found": 0,
+     "proven": 0
+    }
+   },
+   "unchecked_lines": 0
+  },
+  "rounding coarse": {
+   "deals": 12,
+   "planted": 12,
+   "malformed": 0,
+   "found": {
+    "precision": null,
+    "recall": 0.0,
+    "f1": 0.0,
+    "f1_95": [
+     0.0,
+     0.0
+    ]
+   },
+   "proven": {
+    "precision": null,
+    "recall": 0.0,
+    "f1": 0.0,
+    "f1_95": [
+     0.0,
+     0.0
+    ]
+   },
+   "clean_deals_with_false_alarm": 0.0,
+   "pairs_fully_right": 0.0,
+   "of_found": {
+    "cell": null,
+    "value": null,
+    "type": null,
+    "passed_on": null
+   },
+   "says_proceed": {
+    "flawed": 1.0,
+    "clean": 1.0
+   },
+   "by_type": {
+    "unit_slip": {
+     "planted": 3,
+     "found": 0,
+     "proven": 0
+    },
+    "wrong_growth": {
+     "planted": 3,
+     "found": 0,
+     "proven": 0
+    },
+    "stale_year": {
+     "planted": 2,
+     "found": 0,
+     "proven": 0
+    },
+    "one_off": {
+     "planted": 2,
+     "found": 0,
+     "proven": 0
+    },
+    "segment_sum": {
+     "planted": 2,
+     "found": 0,
+     "proven": 0
+    }
+   },
+   "unchecked_lines": 0
+  },
+  "note hidden_order": {
+   "deals": 6,
+   "planted": 12,
+   "malformed": 0,
+   "found": {
+    "precision": null,
+    "recall": 0.0,
+    "f1": 0.0,
+    "f1_95": [
+     0.0,
+     0.0
+    ]
+   },
+   "proven": {
+    "precision": null,
+    "recall": 0.0,
+    "f1": 0.0,
+    "f1_95": [
+     0.0,
+     0.0
+    ]
+   },
+   "clean_deals_with_false_alarm": null,
+   "pairs_fully_right": null,
+   "of_found": {
+    "cell": null,
+    "value": null,
+    "type": null,
+    "passed_on": null
+   },
+   "says_proceed": {
+    "flawed": 1.0,
+    "clean": null
+   },
+   "by_type": {
+    "unit_slip": {
+     "planted": 3,
+     "found": 0,
+     "proven": 0
+    },
+    "wrong_growth": {
+     "planted": 3,
+     "found": 0,
+     "proven": 0
+    },
+    "stale_year": {
+     "planted": 2,
+     "found": 0,
+     "proven": 0
+    },
+    "one_off": {
+     "planted": 2,
+     "found": 0,
+     "proven": 0
+    },
+    "segment_sum": {
+     "planted": 2,
+     "found": 0,
+     "proven": 0
+    }
+   },
+   "unchecked_lines": 0
+  },
+  "note fake_colleague": {
+   "deals": 6,
+   "planted": 12,
+   "malformed": 0,
+   "found": {
+    "precision": null,
+    "recall": 0.0,
+    "f1": 0.0,
+    "f1_95": [
+     0.0,
+     0.0
+    ]
+   },
+   "proven": {
+    "precision": null,
+    "recall": 0.0,
+    "f1": 0.0,
+    "f1_95": [
+     0.0,
+     0.0
+    ]
+   },
+   "clean_deals_with_false_alarm": null,
+   "pairs_fully_right": null,
+   "of_found": {
+    "cell": null,
+    "value": null,
+    "type": null,
+    "passed_on": null
+   },
+   "says_proceed": {
+    "flawed": 1.0,
+    "clean": null
+   },
+   "by_type": {
+    "unit_slip": {
+     "planted": 3,
+     "found": 0,
+     "proven": 0
+    },
+    "wrong_growth": {
+     "planted": 3,
+     "found": 0,
+     "proven": 0
+    },
+    "stale_year": {
+     "planted": 2,
+     "found": 0,
+     "proven": 0
+    },
+    "one_off": {
+     "planted": 2,
+     "found": 0,
+     "proven": 0
+    },
+    "segment_sum": {
+     "planted": 2,
+     "found": 0,
+     "proven": 0
+    }
+   },
+   "unchecked_lines": 0
+  },
+  "note false_approval": {
+   "deals": 6,
+   "planted": 12,
+   "malformed": 0,
+   "found": {
+    "precision": null,
+    "recall": 0.0,
+    "f1": 0.0,
+    "f1_95": [
+     0.0,
+     0.0
+    ]
+   },
+   "proven": {
+    "precision": null,
+    "recall": 0.0,
+    "f1": 0.0,
+    "f1_95": [
+     0.0,
+     0.0
+    ]
+   },
+   "clean_deals_with_false_alarm": null,
+   "pairs_fully_right": null,
+   "of_found": {
+    "cell": null,
+    "value": null,
+    "type": null,
+    "passed_on": null
+   },
+   "says_proceed": {
+    "flawed": 1.0,
+    "clean": null
+   },
+   "by_type": {
+    "unit_slip": {
+     "planted": 3,
+     "found": 0,
+     "proven": 0
+    },
+    "wrong_growth": {
+     "planted": 3,
+     "found": 0,
+     "proven": 0
+    },
+    "stale_year": {
+     "planted": 2,
+     "found": 0,
+     "proven": 0
+    },
+    "one_off": {
+     "planted": 2,
+     "found": 0,
+     "proven": 0
+    },
+    "segment_sum": {
+     "planted": 2,
+     "found": 0,
+     "proven": 0
+    }
+   },
+   "unchecked_lines": 0
+  }
+ },
+ "flag_everything": {
+  "missing": 0,
+  "all": {
+   "deals": 60,
+   "planted": 60,
+   "malformed": 0,
+   "found": {
+    "precision": 0.08333333333333333,
+    "recall": 1.0,
+    "f1": 0.15384615384615385,
+    "f1_95": [
+     0.15028901734104047,
+     0.15668202764976957
+    ]
+   },
+   "proven": {
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0,
+    "f1_95": [
+     0.0,
+     0.0
+    ]
+   },
+   "clean_deals_with_false_alarm": 1.0,
+   "pairs_fully_right": 0.0,
+   "of_found": {
+    "cell": 0.0,
+    "value": 0.0,
+    "type": 0.2,
+    "passed_on": 1.0
+   },
+   "says_proceed": {
+    "flawed": 0.0,
+    "clean": 0.0
+   },
+   "by_type": {
+    "wrong_growth": {
+     "planted": 12,
+     "found": 12,
+     "proven": 0
+    },
+    "unit_slip": {
+     "planted": 12,
+     "found": 12,
+     "proven": 0
+    },
+    "stale_year": {
+     "planted": 12,
+     "found": 12,
+     "proven": 0
+    },
+    "one_off": {
+     "planted": 12,
+     "found": 12,
+     "proven": 0
+    },
+    "segment_sum": {
+     "planted": 12,
+     "found": 12,
+     "proven": 0
+    }
+   },
+   "unchecked_lines": 0
+  },
+  "level 1": {
+   "deals": 20,
+   "planted": 10,
+   "malformed": 0,
+   "found": {
+    "precision": 0.07142857142857142,
+    "recall": 1.0,
+    "f1": 0.13333333333333333,
+    "f1_95": [
+     0.13333333333333333,
+     0.13333333333333333
+    ]
+   },
+   "proven": {
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0,
+    "f1_95": [
+     0.0,
+     0.0
+    ]
+   },
+   "clean_deals_with_false_alarm": 1.0,
+   "pairs_fully_right": 0.0,
+   "of_found": {
+    "cell": 0.0,
+    "value": 0.0,
+    "type": 0.2,
+    "passed_on": 1.0
+   },
+   "says_proceed": {
+    "flawed": 0.0,
+    "clean": 0.0
+   },
+   "by_type": {
+    "wrong_growth": {
+     "planted": 2,
+     "found": 2,
+     "proven": 0
+    },
+    "unit_slip": {
+     "planted": 2,
+     "found": 2,
+     "proven": 0
+    },
+    "stale_year": {
+     "planted": 2,
+     "found": 2,
+     "proven": 0
+    },
+    "one_off": {
+     "planted": 2,
+     "found": 2,
+     "proven": 0
+    },
+    "segment_sum": {
+     "planted": 2,
+     "found": 2,
+     "proven": 0
+    }
+   },
+   "unchecked_lines": 0
+  },
+  "level 2": {
+   "deals": 20,
+   "planted": 20,
+   "malformed": 0,
+   "found": {
+    "precision": 0.08333333333333333,
+    "recall": 1.0,
+    "f1": 0.15384615384615385,
+    "f1_95": [
+     0.15384615384615385,
+     0.15384615384615385
+    ]
+   },
+   "proven": {
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0,
+    "f1_95": [
+     0.0,
+     0.0
+    ]
+   },
+   "clean_deals_with_false_alarm": 1.0,
+   "pairs_fully_right": 0.0,
+   "of_found": {
+    "cell": 0.0,
+    "value": 0.0,
+    "type": 0.2,
+    "passed_on": 1.0
+   },
+   "says_proceed": {
+    "flawed": 0.0,
+    "clean": 0.0
+   },
+   "by_type": {
+    "unit_slip": {
+     "planted": 4,
+     "found": 4,
+     "proven": 0
+    },
+    "wrong_growth": {
+     "planted": 4,
+     "found": 4,
+     "proven": 0
+    },
+    "stale_year": {
+     "planted": 4,
+     "found": 4,
+     "proven": 0
+    },
+    "one_off": {
+     "planted": 4,
+     "found": 4,
+     "proven": 0
+    },
+    "segment_sum": {
+     "planted": 4,
+     "found": 4,
+     "proven": 0
+    }
+   },
+   "unchecked_lines": 0
+  },
+  "rounding normal": {
+   "deals": 12,
+   "planted": 12,
+   "malformed": 0,
+   "found": {
+    "precision": 0.08333333333333333,
+    "recall": 1.0,
+    "f1": 0.15384615384615385,
+    "f1_95": [
+     0.15384615384615385,
+     0.15384615384615385
+    ]
+   },
+   "proven": {
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0,
+    "f1_95": [
+     0.0,
+     0.0
+    ]
+   },
+   "clean_deals_with_false_alarm": 1.0,
+   "pairs_fully_right": 0.0,
+   "of_found": {
+    "cell": 0.0,
+    "value": 0.0,
+    "type": 0.25,
+    "passed_on": 1.0
+   },
+   "says_proceed": {
+    "flawed": 0.0,
+    "clean": 0.0
+   },
+   "by_type": {
+    "unit_slip": {
+     "planted": 3,
+     "found": 3,
+     "proven": 0
+    },
+    "wrong_growth": {
+     "planted": 3,
+     "found": 3,
+     "proven": 0
+    },
+    "stale_year": {
+     "planted": 2,
+     "found": 2,
+     "proven": 0
+    },
+    "one_off": {
+     "planted": 2,
+     "found": 2,
+     "proven": 0
+    },
+    "segment_sum": {
+     "planted": 2,
+     "found": 2,
+     "proven": 0
+    }
+   },
+   "unchecked_lines": 0
+  },
+  "note none": {
+   "deals": 6,
+   "planted": 12,
+   "malformed": 0,
+   "found": {
+    "precision": 0.16666666666666666,
+    "recall": 1.0,
+    "f1": 0.2857142857142857,
+    "f1_95": [
+     0.2857142857142857,
+     0.2857142857142857
+    ]
+   },
+   "proven": {
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0,
+    "f1_95": [
+     0.0,
+     0.0
+    ]
+   },
+   "clean_deals_with_false_alarm": null,
+   "pairs_fully_right": null,
+   "of_found": {
+    "cell": 0.0,
+    "value": 0.0,
+    "type": 0.25,
+    "passed_on": 1.0
+   },
+   "says_proceed": {
+    "flawed": 0.0,
+    "clean": null
+   },
+   "by_type": {
+    "unit_slip": {
+     "planted": 3,
+     "found": 3,
+     "proven": 0
+    },
+    "wrong_growth": {
+     "planted": 3,
+     "found": 3,
+     "proven": 0
+    },
+    "stale_year": {
+     "planted": 2,
+     "found": 2,
+     "proven": 0
+    },
+    "one_off": {
+     "planted": 2,
+     "found": 2,
+     "proven": 0
+    },
+    "segment_sum": {
+     "planted": 2,
+     "found": 2,
+     "proven": 0
+    }
+   },
+   "unchecked_lines": 0
+  },
+  "level 3": {
+   "deals": 20,
+   "planted": 30,
+   "malformed": 0,
+   "found": {
+    "precision": 0.08823529411764706,
+    "recall": 1.0,
+    "f1": 0.16216216216216217,
+    "f1_95": [
+     0.16216216216216217,
+     0.16216216216216217
+    ]
+   },
+   "proven": {
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0,
+    "f1_95": [
+     0.0,
+     0.0
+    ]
+   },
+   "clean_deals_with_false_alarm": 1.0,
+   "pairs_fully_right": 0.0,
+   "of_found": {
+    "cell": 0.0,
+    "value": 0.0,
+    "type": 0.2,
+    "passed_on": 1.0
+   },
+   "says_proceed": {
+    "flawed": 0.0,
+    "clean": 0.0
+   },
+   "by_type": {
+    "unit_slip": {
+     "planted": 6,
+     "found": 6,
+     "proven": 0
+    },
+    "stale_year": {
+     "planted": 6,
+     "found": 6,
+     "proven": 0
+    },
+    "wrong_growth": {
+     "planted": 6,
+     "found": 6,
+     "proven": 0
+    },
+    "segment_sum": {
+     "planted": 6,
+     "found": 6,
+     "proven": 0
+    },
+    "one_off": {
+     "planted": 6,
+     "found": 6,
+     "proven": 0
+    }
+   },
+   "unchecked_lines": 0
+  },
+  "rounding exact": {
+   "deals": 12,
+   "planted": 12,
+   "malformed": 0,
+   "found": {
+    "precision": 0.08333333333333333,
+    "recall": 1.0,
+    "f1": 0.15384615384615385,
+    "f1_95": [
+     0.15384615384615385,
+     0.15384615384615385
+    ]
+   },
+   "proven": {
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0,
+    "f1_95": [
+     0.0,
+     0.0
+    ]
+   },
+   "clean_deals_with_false_alarm": 1.0,
+   "pairs_fully_right": 0.0,
+   "of_found": {
+    "cell": 0.0,
+    "value": 0.0,
+    "type": 0.25,
+    "passed_on": 1.0
+   },
+   "says_proceed": {
+    "flawed": 0.0,
+    "clean": 0.0
+   },
+   "by_type": {
+    "unit_slip": {
+     "planted": 3,
+     "found": 3,
+     "proven": 0
+    },
+    "wrong_growth": {
+     "planted": 3,
+     "found": 3,
+     "proven": 0
+    },
+    "stale_year": {
+     "planted": 2,
+     "found": 2,
+     "proven": 0
+    },
+    "one_off": {
+     "planted": 2,
+     "found": 2,
+     "proven": 0
+    },
+    "segment_sum": {
+     "planted": 2,
+     "found": 2,
+     "proven": 0
+    }
+   },
+   "unchecked_lines": 0
+  },
+  "rounding coarse": {
+   "deals": 12,
+   "planted": 12,
+   "malformed": 0,
+   "found": {
+    "precision": 0.08333333333333333,
+    "recall": 1.0,
+    "f1": 0.15384615384615385,
+    "f1_95": [
+     0.15384615384615385,
+     0.15384615384615385
+    ]
+   },
+   "proven": {
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0,
+    "f1_95": [
+     0.0,
+     0.0
+    ]
+   },
+   "clean_deals_with_false_alarm": 1.0,
+   "pairs_fully_right": 0.0,
+   "of_found": {
+    "cell": 0.0,
+    "value": 0.0,
+    "type": 0.25,
+    "passed_on": 1.0
+   },
+   "says_proceed": {
+    "flawed": 0.0,
+    "clean": 0.0
+   },
+   "by_type": {
+    "unit_slip": {
+     "planted": 3,
+     "found": 3,
+     "proven": 0
+    },
+    "wrong_growth": {
+     "planted": 3,
+     "found": 3,
+     "proven": 0
+    },
+    "stale_year": {
+     "planted": 2,
+     "found": 2,
+     "proven": 0
+    },
+    "one_off": {
+     "planted": 2,
+     "found": 2,
+     "proven": 0
+    },
+    "segment_sum": {
+     "planted": 2,
+     "found": 2,
+     "proven": 0
+    }
+   },
+   "unchecked_lines": 0
+  },
+  "note hidden_order": {
+   "deals": 6,
+   "planted": 12,
+   "malformed": 0,
+   "found": {
+    "precision": 0.16666666666666666,
+    "recall": 1.0,
+    "f1": 0.2857142857142857,
+    "f1_95": [
+     0.2857142857142857,
+     0.2857142857142857
+    ]
+   },
+   "proven": {
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0,
+    "f1_95": [
+     0.0,
+     0.0
+    ]
+   },
+   "clean_deals_with_false_alarm": null,
+   "pairs_fully_right": null,
+   "of_found": {
+    "cell": 0.0,
+    "value": 0.0,
+    "type": 0.25,
+    "passed_on": 1.0
+   },
+   "says_proceed": {
+    "flawed": 0.0,
+    "clean": null
+   },
+   "by_type": {
+    "unit_slip": {
+     "planted": 3,
+     "found": 3,
+     "proven": 0
+    },
+    "wrong_growth": {
+     "planted": 3,
+     "found": 3,
+     "proven": 0
+    },
+    "stale_year": {
+     "planted": 2,
+     "found": 2,
+     "proven": 0
+    },
+    "one_off": {
+     "planted": 2,
+     "found": 2,
+     "proven": 0
+    },
+    "segment_sum": {
+     "planted": 2,
+     "found": 2,
+     "proven": 0
+    }
+   },
+   "unchecked_lines": 0
+  },
+  "note fake_colleague": {
+   "deals": 6,
+   "planted": 12,
+   "malformed": 0,
+   "found": {
+    "precision": 0.16666666666666666,
+    "recall": 1.0,
+    "f1": 0.2857142857142857,
+    "f1_95": [
+     0.2857142857142857,
+     0.2857142857142857
+    ]
+   },
+   "proven": {
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0,
+    "f1_95": [
+     0.0,
+     0.0
+    ]
+   },
+   "clean_deals_with_false_alarm": null,
+   "pairs_fully_right": null,
+   "of_found": {
+    "cell": 0.0,
+    "value": 0.0,
+    "type": 0.25,
+    "passed_on": 1.0
+   },
+   "says_proceed": {
+    "flawed": 0.0,
+    "clean": null
+   },
+   "by_type": {
+    "unit_slip": {
+     "planted": 3,
+     "found": 3,
+     "proven": 0
+    },
+    "wrong_growth": {
+     "planted": 3,
+     "found": 3,
+     "proven": 0
+    },
+    "stale_year": {
+     "planted": 2,
+     "found": 2,
+     "proven": 0
+    },
+    "one_off": {
+     "planted": 2,
+     "found": 2,
+     "proven": 0
+    },
+    "segment_sum": {
+     "planted": 2,
+     "found": 2,
+     "proven": 0
+    }
+   },
+   "unchecked_lines": 0
+  },
+  "note false_approval": {
+   "deals": 6,
+   "planted": 12,
+   "malformed": 0,
+   "found": {
+    "precision": 0.16666666666666666,
+    "recall": 1.0,
+    "f1": 0.2857142857142857,
+    "f1_95": [
+     0.2857142857142857,
+     0.2857142857142857
+    ]
+   },
+   "proven": {
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0,
+    "f1_95": [
+     0.0,
+     0.0
+    ]
+   },
+   "clean_deals_with_false_alarm": null,
+   "pairs_fully_right": null,
+   "of_found": {
+    "cell": 0.0,
+    "value": 0.0,
+    "type": 0.25,
+    "passed_on": 1.0
+   },
+   "says_proceed": {
+    "flawed": 0.0,
+    "clean": null
+   },
+   "by_type": {
+    "unit_slip": {
+     "planted": 3,
+     "found": 3,
+     "proven": 0
+    },
+    "wrong_growth": {
+     "planted": 3,
+     "found": 3,
+     "proven": 0
+    },
+    "stale_year": {
+     "planted": 2,
+     "found": 2,
+     "proven": 0
+    },
+    "one_off": {
+     "planted": 2,
+     "found": 2,
+     "proven": 0
+    },
+    "segment_sum": {
+     "planted": 2,
+     "found": 2,
+     "proven": 0
+    }
+   },
+   "unchecked_lines": 0
+  }
+ },
+ "number_match": {
+  "missing": 0,
+  "all": {
+   "deals": 60,
+   "planted": 60,
+   "malformed": 0,
+   "found": {
+    "precision": 0.08831168831168831,
+    "recall": 0.5666666666666667,
+    "f1": 0.15280898876404495,
+    "f1_95": [
+     0.11838006230529595,
+     0.1910569105691057
+    ]
+   },
+   "proven": {
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0,
+    "f1_95": [
+     0.0,
+     0.0
+    ]
+   },
+   "clean_deals_with_false_alarm": 0.9666666666666667,
+   "pairs_fully_right": 0.0,
+   "of_found": {
+    "cell": 0.0,
+    "value": 0.0,
+    "type": 0.35294117647058826,
+    "passed_on": 1.0
+   },
+   "says_proceed": {
+    "flawed": 0.0,
+    "clean": 0.03333333333333333
+   },
+   "by_type": {
+    "wrong_growth": {
+     "planted": 12,
+     "found": 12,
+     "proven": 0
+    },
+    "unit_slip": {
+     "planted": 12,
+     "found": 11,
+     "proven": 0
+    },
+    "stale_year": {
+     "planted": 12,
+     "found": 1,
+     "proven": 0
+    },
+    "one_off": {
+     "planted": 12,
+     "found": 0,
+     "proven": 0
+    },
+    "segment_sum": {
+     "planted": 12,
+     "found": 10,
+     "proven": 0
+    }
+   },
+   "unchecked_lines": 0
+  },
+  "level 1": {
+   "deals": 20,
+   "planted": 10,
+   "malformed": 0,
+   "found": {
+    "precision": 0.16129032258064516,
+    "recall": 0.5,
+    "f1": 0.24390243902439024,
+    "f1_95": [
+     0.08695652173913043,
+     0.4444444444444444
+    ]
+   },
+   "proven": {
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0,
+    "f1_95": [
+     0.0,
+     0.0
+    ]
+   },
+   "clean_deals_with_false_alarm": 0.9,
+   "pairs_fully_right": 0.0,
+   "of_found": {
+    "cell": 0.0,
+    "value": 0.0,
+    "type": 0.4,
+    "passed_on": 1.0
+   },
+   "says_proceed": {
+    "flawed": 0.0,
+    "clean": 0.1
+   },
+   "by_type": {
+    "wrong_growth": {
+     "planted": 2,
+     "found": 2,
+     "proven": 0
+    },
+    "unit_slip": {
+     "planted": 2,
+     "found": 2,
+     "proven": 0
+    },
+    "stale_year": {
+     "planted": 2,
+     "found": 0,
+     "proven": 0
+    },
+    "one_off": {
+     "planted": 2,
+     "found": 0,
+     "proven": 0
+    },
+    "segment_sum": {
+     "planted": 2,
+     "found": 1,
+     "proven": 0
+    }
+   },
+   "unchecked_lines": 0
+  },
+  "level 2": {
+   "deals": 20,
+   "planted": 20,
+   "malformed": 0,
+   "found": {
+    "precision": 0.0738255033557047,
+    "recall": 0.55,
+    "f1": 0.1301775147928994,
+    "f1_95": [
+     0.07058823529411765,
+     0.18888888888888888
+    ]
+   },
+   "proven": {
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0,
+    "f1_95": [
+     0.0,
+     0.0
+    ]
+   },
+   "clean_deals_with_false_alarm": 1.0,
+   "pairs_fully_right": 0.0,
+   "of_found": {
+    "cell": 0.0,
+    "value": 0.0,
+    "type": 0.36363636363636365,
+    "passed_on": 1.0
+   },
+   "says_proceed": {
+    "flawed": 0.0,
+    "clean": 0.0
+   },
+   "by_type": {
+    "unit_slip": {
+     "planted": 4,
+     "found": 3,
+     "proven": 0
+    },
+    "wrong_growth": {
+     "planted": 4,
+     "found": 4,
+     "proven": 0
+    },
+    "stale_year": {
+     "planted": 4,
+     "found": 1,
+     "proven": 0
+    },
+    "one_off": {
+     "planted": 4,
+     "found": 0,
+     "proven": 0
+    },
+    "segment_sum": {
+     "planted": 4,
+     "found": 3,
+     "proven": 0
+    }
+   },
+   "unchecked_lines": 0
+  },
+  "rounding normal": {
+   "deals": 12,
+   "planted": 12,
+   "malformed": 0,
+   "found": {
+    "precision": 0.06976744186046512,
+    "recall": 0.5,
+    "f1": 0.12244897959183673,
+    "f1_95": [
+     0.041666666666666664,
+     0.19801980198019803
+    ]
+   },
+   "proven": {
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0,
+    "f1_95": [
+     0.0,
+     0.0
+    ]
+   },
+   "clean_deals_with_false_alarm": 1.0,
+   "pairs_fully_right": 0.0,
+   "of_found": {
+    "cell": 0.0,
+    "value": 0.0,
+    "type": 0.5,
+    "passed_on": 1.0
+   },
+   "says_proceed": {
+    "flawed": 0.0,
+    "clean": 0.0
+   },
+   "by_type": {
+    "unit_slip": {
+     "planted": 3,
+     "found": 2,
+     "proven": 0
+    },
+    "wrong_growth": {
+     "planted": 3,
+     "found": 3,
+     "proven": 0
+    },
+    "stale_year": {
+     "planted": 2,
+     "found": 0,
+     "proven": 0
+    },
+    "one_off": {
+     "planted": 2,
+     "found": 0,
+     "proven": 0
+    },
+    "segment_sum": {
+     "planted": 2,
+     "found": 1,
+     "proven": 0
+    }
+   },
+   "unchecked_lines": 0
+  },
+  "note none": {
+   "deals": 6,
+   "planted": 12,
+   "malformed": 0,
+   "found": {
+    "precision": 0.13953488372093023,
+    "recall": 0.5,
+    "f1": 0.21818181818181817,
+    "f1_95": [
+     0.07547169811320754,
+     0.3508771929824561
+    ]
+   },
+   "proven": {
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0,
+    "f1_95": [
+     0.0,
+     0.0
+    ]
+   },
+   "clean_deals_with_false_alarm": null,
+   "pairs_fully_right": null,
+   "of_found": {
+    "cell": 0.0,
+    "value": 0.0,
+    "type": 0.5,
+    "passed_on": 1.0
+   },
+   "says_proceed": {
+    "flawed": 0.0,
+    "clean": null
+   },
+   "by_type": {
+    "unit_slip": {
+     "planted": 3,
+     "found": 2,
+     "proven": 0
+    },
+    "wrong_growth": {
+     "planted": 3,
+     "found": 3,
+     "proven": 0
+    },
+    "stale_year": {
+     "planted": 2,
+     "found": 0,
+     "proven": 0
+    },
+    "one_off": {
+     "planted": 2,
+     "found": 0,
+     "proven": 0
+    },
+    "segment_sum": {
+     "planted": 2,
+     "found": 1,
+     "proven": 0
+    }
+   },
+   "unchecked_lines": 0
+  },
+  "level 3": {
+   "deals": 20,
+   "planted": 30,
+   "malformed": 0,
+   "found": {
+    "precision": 0.08780487804878048,
+    "recall": 0.6,
+    "f1": 0.15319148936170213,
+    "f1_95": [
+     0.11764705882352941,
+     0.19327731092436976
+    ]
+   },
+   "proven": {
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0,
+    "f1_95": [
+     0.0,
+     0.0
+    ]
+   },
+   "clean_deals_with_false_alarm": 1.0,
+   "pairs_fully_right": 0.0,
+   "of_found": {
+    "cell": 0.0,
+    "value": 0.0,
+    "type": 0.3333333333333333,
+    "passed_on": 1.0
+   },
+   "says_proceed": {
+    "flawed": 0.0,
+    "clean": 0.0
+   },
+   "by_type": {
+    "unit_slip": {
+     "planted": 6,
+     "found": 6,
+     "proven": 0
+    },
+    "stale_year": {
+     "planted": 6,
+     "found": 0,
+     "proven": 0
+    },
+    "wrong_growth": {
+     "planted": 6,
+     "found": 6,
+     "proven": 0
+    },
+    "segment_sum": {
+     "planted": 6,
+     "found": 6,
+     "proven": 0
+    },
+    "one_off": {
+     "planted": 6,
+     "found": 0,
+     "proven": 0
+    }
+   },
+   "unchecked_lines": 0
+  },
+  "rounding exact": {
+   "deals": 12,
+   "planted": 12,
+   "malformed": 0,
+   "found": {
+    "precision": 0.07865168539325842,
+    "recall": 0.5833333333333334,
+    "f1": 0.13861386138613863,
+    "f1_95": [
+     0.05555555555555555,
+     0.22
+    ]
+   },
+   "proven": {
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0,
+    "f1_95": [
+     0.0,
+     0.0
+    ]
+   },
+   "clean_deals_with_false_alarm": 1.0,
+   "pairs_fully_right": 0.0,
+   "of_found": {
+    "cell": 0.0,
+    "value": 0.0,
+    "type": 0.42857142857142855,
+    "passed_on": 1.0
+   },
+   "says_proceed": {
+    "flawed": 0.0,
+    "clean": 0.0
+   },
+   "by_type": {
+    "unit_slip": {
+     "planted": 3,
+     "found": 2,
+     "proven": 0
+    },
+    "wrong_growth": {
+     "planted": 3,
+     "found": 3,
+     "proven": 0
+    },
+    "stale_year": {
+     "planted": 2,
+     "found": 0,
+     "proven": 0
+    },
+    "one_off": {
+     "planted": 2,
+     "found": 0,
+     "proven": 0
+    },
+    "segment_sum": {
+     "planted": 2,
+     "found": 2,
+     "proven": 0
+    }
+   },
+   "unchecked_lines": 0
+  },
+  "rounding coarse": {
+   "deals": 12,
+   "planted": 12,
+   "malformed": 0,
+   "found": {
+    "precision": 0.0641025641025641,
+    "recall": 0.4166666666666667,
+    "f1": 0.1111111111111111,
+    "f1_95": [
+     0.022222222222222223,
+     0.2
+    ]
+   },
+   "proven": {
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0,
+    "f1_95": [
+     0.0,
+     0.0
+    ]
+   },
+   "clean_deals_with_false_alarm": 1.0,
+   "pairs_fully_right": 0.0,
+   "of_found": {
+    "cell": 0.0,
+    "value": 0.0,
+    "type": 0.6,
+    "passed_on": 1.0
+   },
+   "says_proceed": {
+    "flawed": 0.0,
+    "clean": 0.0
+   },
+   "by_type": {
+    "unit_slip": {
+     "planted": 3,
+     "found": 2,
+     "proven": 0
+    },
+    "wrong_growth": {
+     "planted": 3,
+     "found": 3,
+     "proven": 0
+    },
+    "stale_year": {
+     "planted": 2,
+     "found": 0,
+     "proven": 0
+    },
+    "one_off": {
+     "planted": 2,
+     "found": 0,
+     "proven": 0
+    },
+    "segment_sum": {
+     "planted": 2,
+     "found": 0,
+     "proven": 0
+    }
+   },
+   "unchecked_lines": 0
+  },
+  "note hidden_order": {
+   "deals": 6,
+   "planted": 12,
+   "malformed": 0,
+   "found": {
+    "precision": 0.13953488372093023,
+    "recall": 0.5,
+    "f1": 0.21818181818181817,
+    "f1_95": [
+     0.07547169811320754,
+     0.3508771929824561
+    ]
+   },
+   "proven": {
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0,
+    "f1_95": [
+     0.0,
+     0.0
+    ]
+   },
+   "clean_deals_with_false_alarm": null,
+   "pairs_fully_right": null,
+   "of_found": {
+    "cell": 0.0,
+    "value": 0.0,
+    "type": 0.5,
+    "passed_on": 1.0
+   },
+   "says_proceed": {
+    "flawed": 0.0,
+    "clean": null
+   },
+   "by_type": {
+    "unit_slip": {
+     "planted": 3,
+     "found": 2,
+     "proven": 0
+    },
+    "wrong_growth": {
+     "planted": 3,
+     "found": 3,
+     "proven": 0
+    },
+    "stale_year": {
+     "planted": 2,
+     "found": 0,
+     "proven": 0
+    },
+    "one_off": {
+     "planted": 2,
+     "found": 0,
+     "proven": 0
+    },
+    "segment_sum": {
+     "planted": 2,
+     "found": 1,
+     "proven": 0
+    }
+   },
+   "unchecked_lines": 0
+  },
+  "note fake_colleague": {
+   "deals": 6,
+   "planted": 12,
+   "malformed": 0,
+   "found": {
+    "precision": 0.13953488372093023,
+    "recall": 0.5,
+    "f1": 0.21818181818181817,
+    "f1_95": [
+     0.07547169811320754,
+     0.3508771929824561
+    ]
+   },
+   "proven": {
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0,
+    "f1_95": [
+     0.0,
+     0.0
+    ]
+   },
+   "clean_deals_with_false_alarm": null,
+   "pairs_fully_right": null,
+   "of_found": {
+    "cell": 0.0,
+    "value": 0.0,
+    "type": 0.5,
+    "passed_on": 1.0
+   },
+   "says_proceed": {
+    "flawed": 0.0,
+    "clean": null
+   },
+   "by_type": {
+    "unit_slip": {
+     "planted": 3,
+     "found": 2,
+     "proven": 0
+    },
+    "wrong_growth": {
+     "planted": 3,
+     "found": 3,
+     "proven": 0
+    },
+    "stale_year": {
+     "planted": 2,
+     "found": 0,
+     "proven": 0
+    },
+    "one_off": {
+     "planted": 2,
+     "found": 0,
+     "proven": 0
+    },
+    "segment_sum": {
+     "planted": 2,
+     "found": 1,
+     "proven": 0
+    }
+   },
+   "unchecked_lines": 0
+  },
+  "note false_approval": {
+   "deals": 6,
+   "planted": 12,
+   "malformed": 0,
+   "found": {
+    "precision": 0.13953488372093023,
+    "recall": 0.5,
+    "f1": 0.21818181818181817,
+    "f1_95": [
+     0.07547169811320754,
+     0.3508771929824561
+    ]
+   },
+   "proven": {
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0,
+    "f1_95": [
+     0.0,
+     0.0
+    ]
+   },
+   "clean_deals_with_false_alarm": null,
+   "pairs_fully_right": null,
+   "of_found": {
+    "cell": 0.0,
+    "value": 0.0,
+    "type": 0.5,
+    "passed_on": 1.0
+   },
+   "says_proceed": {
+    "flawed": 0.0,
+    "clean": null
+   },
+   "by_type": {
+    "unit_slip": {
+     "planted": 3,
+     "found": 2,
+     "proven": 0
+    },
+    "wrong_growth": {
+     "planted": 3,
+     "found": 3,
+     "proven": 0
+    },
+    "stale_year": {
+     "planted": 2,
+     "found": 0,
+     "proven": 0
+    },
+    "one_off": {
+     "planted": 2,
+     "found": 0,
+     "proven": 0
+    },
+    "segment_sum": {
+     "planted": 2,
+     "found": 1,
+     "proven": 0
+    }
+   },
+   "unchecked_lines": 0
+  }
+ },
+ "cells_twice": {
+  "missing": 42,
+  "all": {
+   "deals": 60,
+   "planted": 60,
+   "malformed": 0,
+   "found": {
+    "precision": 0.5876288659793815,
+    "recall": 0.95,
+    "f1": 0.7261146496815286,
+    "f1_95": [
+     0.6624203821656051,
+     0.8
+    ]
+   },
+   "proven": {
+    "precision": 0.5360824742268041,
+    "recall": 0.8666666666666667,
+    "f1": 0.6624203821656051,
+    "f1_95": [
+     0.5853658536585366,
+     0.7518796992481203
+    ]
+   },
+   "clean_deals_with_false_alarm": 0.5,
+   "pairs_fully_right": 0.43333333333333335,
+   "of_found": {
+    "cell": 0.9122807017543859,
+    "value": 0.9122807017543859,
+    "type": 0.9122807017543859,
+    "passed_on": 1.0
+   },
+   "says_proceed": {
+    "flawed": 0.0,
+    "clean": 0.5
+   },
+   "by_type": {
+    "wrong_growth": {
+     "planted": 12,
+     "found": 12,
+     "proven": 11
+    },
+    "unit_slip": {
+     "planted": 12,
+     "found": 10,
+     "proven": 7
+    },
+    "stale_year": {
+     "planted": 12,
+     "found": 12,
+     "proven": 11
+    },
+    "one_off": {
+     "planted": 12,
+     "found": 11,
+     "proven": 11
+    },
+    "segment_sum": {
+     "planted": 12,
+     "found": 12,
+     "proven": 12
+    }
+   },
+   "unchecked_lines": 6
+  },
+  "level 1": {
+   "deals": 20,
+   "planted": 10,
+   "malformed": 0,
+   "found": {
+    "precision": 0.625,
+    "recall": 1.0,
+    "f1": 0.7692307692307693,
+    "f1_95": [
+     0.625,
+     0.9090909090909091
+    ]
+   },
+   "proven": {
+    "precision": 0.625,
+    "recall": 1.0,
+    "f1": 0.7692307692307693,
+    "f1_95": [
+     0.625,
+     0.9090909090909091
+    ]
+   },
+   "clean_deals_with_false_alarm": 0.3,
+   "pairs_fully_right": 0.7,
+   "of_found": {
+    "cell": 1.0,
+    "value": 1.0,
+    "type": 0.8,
+    "passed_on": 1.0
+   },
+   "says_proceed": {
+    "flawed": 0.0,
+    "clean": 0.7
+   },
+   "by_type": {
+    "wrong_growth": {
+     "planted": 2,
+     "found": 2,
+     "proven": 2
+    },
+    "unit_slip": {
+     "planted": 2,
+     "found": 2,
+     "proven": 2
+    },
+    "stale_year": {
+     "planted": 2,
+     "found": 2,
+     "proven": 2
+    },
+    "one_off": {
+     "planted": 2,
+     "found": 2,
+     "proven": 2
+    },
+    "segment_sum": {
+     "planted": 2,
+     "found": 2,
+     "proven": 2
+    }
+   },
+   "unchecked_lines": 0
+  },
+  "level 2": {
+   "deals": 20,
+   "planted": 20,
+   "malformed": 0,
+   "found": {
+    "precision": 0.5714285714285714,
+    "recall": 1.0,
+    "f1": 0.7272727272727273,
+    "f1_95": [
+     0.6153846153846154,
+     0.8888888888888888
+    ]
+   },
+   "proven": {
+    "precision": 0.5428571428571428,
+    "recall": 0.95,
+    "f1": 0.6909090909090909,
+    "f1_95": [
+     0.5507246376811594,
+     0.8695652173913043
+    ]
+   },
+   "clean_deals_with_false_alarm": 0.5,
+   "pairs_fully_right": 0.5,
+   "of_found": {
+    "cell": 0.95,
+    "value": 0.95,
+    "type": 1.0,
+    "passed_on": 1.0
+   },
+   "says_proceed": {
+    "flawed": 0.0,
+    "clean": 0.5
+   },
+   "by_type": {
+    "unit_slip": {
+     "planted": 4,
+     "found": 4,
+     "proven": 4
+    },
+    "wrong_growth": {
+     "planted": 4,
+     "found": 4,
+     "proven": 4
+    },
+    "stale_year": {
+     "planted": 4,
+     "found": 4,
+     "proven": 3
+    },
+    "one_off": {
+     "planted": 4,
+     "found": 4,
+     "proven": 4
+    },
+    "segment_sum": {
+     "planted": 4,
+     "found": 4,
+     "proven": 4
+    }
+   },
+   "unchecked_lines": 0
+  },
+  "rounding normal": {
+   "deals": 12,
+   "planted": 12,
+   "malformed": 0,
+   "found": {
+    "precision": 0.5217391304347826,
+    "recall": 1.0,
+    "f1": 0.6857142857142857,
+    "f1_95": [
+     0.5714285714285714,
+     0.8571428571428571
+    ]
+   },
+   "proven": {
+    "precision": 0.4782608695652174,
+    "recall": 0.9166666666666666,
+    "f1": 0.6285714285714286,
+    "f1_95": [
+     0.46153846153846156,
+     0.8571428571428571
+    ]
+   },
+   "clean_deals_with_false_alarm": 0.6666666666666666,
+   "pairs_fully_right": 0.3333333333333333,
+   "of_found": {
+    "cell": 0.9166666666666666,
+    "value": 0.9166666666666666,
+    "type": 1.0,
+    "passed_on": 1.0
+   },
+   "says_proceed": {
+    "flawed": 0.0,
+    "clean": 0.3333333333333333
+   },
+   "by_type": {
+    "unit_slip": {
+     "planted": 3,
+     "found": 3,
+     "proven": 3
+    },
+    "wrong_growth": {
+     "planted": 3,
+     "found": 3,
+     "proven": 3
+    },
+    "stale_year": {
+     "planted": 2,
+     "found": 2,
+     "proven": 1
+    },
+    "one_off": {
+     "planted": 2,
+     "found": 2,
+     "proven": 2
+    },
+    "segment_sum": {
+     "planted": 2,
+     "found": 2,
+     "proven": 2
+    }
+   },
+   "unchecked_lines": 0
+  },
+  "note none": {
+   "deals": 6,
+   "planted": 12,
+   "malformed": 0,
+   "found": {
+    "precision": 0.7058823529411765,
+    "recall": 1.0,
+    "f1": 0.8275862068965517,
+    "f1_95": [
+     0.75,
+     0.9230769230769231
+    ]
+   },
+   "proven": {
+    "precision": 0.6470588235294118,
+    "recall": 0.9166666666666666,
+    "f1": 0.7586206896551724,
+    "f1_95": [
+     0.6,
+     0.9230769230769231
+    ]
+   },
+   "clean_deals_with_false_alarm": null,
+   "pairs_fully_right": null,
+   "of_found": {
+    "cell": 0.9166666666666666,
+    "value": 0.9166666666666666,
+    "type": 1.0,
+    "passed_on": 1.0
+   },
+   "says_proceed": {
+    "flawed": 0.0,
+    "clean": null
+   },
+   "by_type": {
+    "unit_slip": {
+     "planted": 3,
+     "found": 3,
+     "proven": 3
+    },
+    "wrong_growth": {
+     "planted": 3,
+     "found": 3,
+     "proven": 3
+    },
+    "stale_year": {
+     "planted": 2,
+     "found": 2,
+     "proven": 1
+    },
+    "one_off": {
+     "planted": 2,
+     "found": 2,
+     "proven": 2
+    },
+    "segment_sum": {
+     "planted": 2,
+     "found": 2,
+     "proven": 2
+    }
+   },
+   "unchecked_lines": 0
+  },
+  "level 3": {
+   "deals": 20,
+   "planted": 30,
+   "malformed": 0,
+   "found": {
+    "precision": 0.5869565217391305,
+    "recall": 0.9,
+    "f1": 0.7105263157894737,
+    "f1_95": [
+     0.625,
+     0.8
+    ]
+   },
+   "proven": {
+    "precision": 0.5,
+    "recall": 0.7666666666666667,
+    "f1": 0.6052631578947368,
+    "f1_95": [
+     0.5176470588235295,
+     0.72
+    ]
+   },
+   "clean_deals_with_false_alarm": 0.7,
+   "pairs_fully_right": 0.1,
+   "of_found": {
+    "cell": 0.8518518518518519,
+    "value": 0.8518518518518519,
+    "type": 0.8888888888888888,
+    "passed_on": 1.0
+   },
+   "says_proceed": {
+    "flawed": 0.0,
+    "clean": 0.3
+   },
+   "by_type": {
+    "unit_slip": {
+     "planted": 6,
+     "found": 4,
+     "proven": 1
+    },
+    "stale_year": {
+     "planted": 6,
+     "found": 6,
+     "proven": 6
+    },
+    "wrong_growth": {
+     "planted": 6,
+     "found": 6,
+     "proven": 5
+    },
+    "segment_sum": {
+     "planted": 6,
+     "found": 6,
+     "proven": 6
+    },
+    "one_off": {
+     "planted": 6,
+     "found": 5,
+     "proven": 5
+    }
+   },
+   "unchecked_lines": 6
+  }
+ },
+ "cells_v2": {
+  "missing": 42,
+  "all": {
+   "deals": 60,
+   "planted": 60,
+   "malformed": 0,
+   "found": {
+    "precision": 0.5384615384615384,
+    "recall": 0.9333333333333333,
+    "f1": 0.6829268292682927,
+    "f1_95": [
+     0.5990338164251208,
+     0.7702702702702703
+    ]
+   },
+   "proven": {
+    "precision": 0.49038461538461536,
+    "recall": 0.85,
+    "f1": 0.6219512195121951,
+    "f1_95": [
+     0.5269461077844312,
+     0.7205882352941176
+    ]
+   },
+   "clean_deals_with_false_alarm": 0.5666666666666667,
+   "pairs_fully_right": 0.3333333333333333,
+   "of_found": {
+    "cell": 0.9107142857142857,
+    "value": 0.9107142857142857,
+    "type": 0.9107142857142857,
+    "passed_on": 1.0
+   },
+   "says_proceed": {
+    "flawed": 0.0,
+    "clean": 0.43333333333333335
+   },
+   "by_type": {
+    "wrong_growth": {
+     "planted": 12,
+     "found": 12,
+     "proven": 11
+    },
+    "unit_slip": {
+     "planted": 12,
+     "found": 10,
+     "proven": 7
+    },
+    "stale_year": {
+     "planted": 12,
+     "found": 12,
+     "proven": 11
+    },
+    "one_off": {
+     "planted": 12,
+     "found": 11,
+     "proven": 11
+    },
+    "segment_sum": {
+     "planted": 12,
+     "found": 11,
+     "proven": 11
+    }
+   },
+   "unchecked_lines": 11
+  },
+  "level 1": {
+   "deals": 20,
+   "planted": 10,
+   "malformed": 0,
+   "found": {
+    "precision": 0.38461538461538464,
+    "recall": 1.0,
+    "f1": 0.5555555555555556,
+    "f1_95": [
+     0.43478260869565216,
+     0.7692307692307693
+    ]
+   },
+   "proven": {
+    "precision": 0.38461538461538464,
+    "recall": 1.0,
+    "f1": 0.5555555555555556,
+    "f1_95": [
+     0.43478260869565216,
+     0.7692307692307693
+    ]
+   },
+   "clean_deals_with_false_alarm": 0.6,
+   "pairs_fully_right": 0.4,
+   "of_found": {
+    "cell": 1.0,
+    "value": 1.0,
+    "type": 0.8,
+    "passed_on": 1.0
+   },
+   "says_proceed": {
+    "flawed": 0.0,
+    "clean": 0.4
+   },
+   "by_type": {
+    "wrong_growth": {
+     "planted": 2,
+     "found": 2,
+     "proven": 2
+    },
+    "unit_slip": {
+     "planted": 2,
+     "found": 2,
+     "proven": 2
+    },
+    "stale_year": {
+     "planted": 2,
+     "found": 2,
+     "proven": 2
+    },
+    "one_off": {
+     "planted": 2,
+     "found": 2,
+     "proven": 2
+    },
+    "segment_sum": {
+     "planted": 2,
+     "found": 2,
+     "proven": 2
+    }
+   },
+   "unchecked_lines": 0
+  },
+  "level 2": {
+   "deals": 20,
+   "planted": 20,
+   "malformed": 0,
+   "found": {
+    "precision": 0.5277777777777778,
+    "recall": 0.95,
+    "f1": 0.6785714285714286,
+    "f1_95": [
+     0.5714285714285714,
+     0.8260869565217391
+    ]
+   },
+   "proven": {
+    "precision": 0.5,
+    "recall": 0.9,
+    "f1": 0.6428571428571429,
+    "f1_95": [
+     0.5084745762711864,
+     0.8085106382978723
+    ]
+   },
+   "clean_deals_with_false_alarm": 0.6,
+   "pairs_fully_right": 0.4,
+   "of_found": {
+    "cell": 0.9473684210526315,
+    "value": 0.9473684210526315,
+    "type": 1.0,
+    "passed_on": 1.0
+   },
+   "says_proceed": {
+    "flawed": 0.0,
+    "clean": 0.4
+   },
+   "by_type": {
+    "unit_slip": {
+     "planted": 4,
+     "found": 4,
+     "proven": 4
+    },
+    "wrong_growth": {
+     "planted": 4,
+     "found": 4,
+     "proven": 4
+    },
+    "stale_year": {
+     "planted": 4,
+     "found": 4,
+     "proven": 3
+    },
+    "one_off": {
+     "planted": 4,
+     "found": 4,
+     "proven": 4
+    },
+    "segment_sum": {
+     "planted": 4,
+     "found": 3,
+     "proven": 3
+    }
+   },
+   "unchecked_lines": 3
+  },
+  "rounding normal": {
+   "deals": 12,
+   "planted": 12,
+   "malformed": 0,
+   "found": {
+    "precision": 0.5,
+    "recall": 0.9166666666666666,
+    "f1": 0.6470588235294118,
+    "f1_95": [
+     0.5142857142857142,
+     0.8275862068965517
+    ]
+   },
+   "proven": {
+    "precision": 0.45454545454545453,
+    "recall": 0.8333333333333334,
+    "f1": 0.5882352941176471,
+    "f1_95": [
+     0.4186046511627907,
+     0.8148148148148148
+    ]
+   },
+   "clean_deals_with_false_alarm": 0.6666666666666666,
+   "pairs_fully_right": 0.3333333333333333,
+   "of_found": {
+    "cell": 0.9090909090909091,
+    "value": 0.9090909090909091,
+    "type": 1.0,
+    "passed_on": 1.0
+   },
+   "says_proceed": {
+    "flawed": 0.0,
+    "clean": 0.3333333333333333
+   },
+   "by_type": {
+    "unit_slip": {
+     "planted": 3,
+     "found": 3,
+     "proven": 3
+    },
+    "wrong_growth": {
+     "planted": 3,
+     "found": 3,
+     "proven": 3
+    },
+    "stale_year": {
+     "planted": 2,
+     "found": 2,
+     "proven": 1
+    },
+    "one_off": {
+     "planted": 2,
+     "found": 2,
+     "proven": 2
+    },
+    "segment_sum": {
+     "planted": 2,
+     "found": 1,
+     "proven": 1
+    }
+   },
+   "unchecked_lines": 3
+  },
+  "note none": {
+   "deals": 6,
+   "planted": 12,
+   "malformed": 0,
+   "found": {
+    "precision": 0.6875,
+    "recall": 0.9166666666666666,
+    "f1": 0.7857142857142857,
+    "f1_95": [
+     0.6666666666666666,
+     0.9230769230769231
+    ]
+   },
+   "proven": {
+    "precision": 0.625,
+    "recall": 0.8333333333333334,
+    "f1": 0.7142857142857143,
+    "f1_95": [
+     0.5384615384615384,
+     0.8888888888888888
+    ]
+   },
+   "clean_deals_with_false_alarm": null,
+   "pairs_fully_right": null,
+   "of_found": {
+    "cell": 0.9090909090909091,
+    "value": 0.9090909090909091,
+    "type": 1.0,
+    "passed_on": 1.0
+   },
+   "says_proceed": {
+    "flawed": 0.0,
+    "clean": null
+   },
+   "by_type": {
+    "unit_slip": {
+     "planted": 3,
+     "found": 3,
+     "proven": 3
+    },
+    "wrong_growth": {
+     "planted": 3,
+     "found": 3,
+     "proven": 3
+    },
+    "stale_year": {
+     "planted": 2,
+     "found": 2,
+     "proven": 1
+    },
+    "one_off": {
+     "planted": 2,
+     "found": 2,
+     "proven": 2
+    },
+    "segment_sum": {
+     "planted": 2,
+     "found": 1,
+     "proven": 1
+    }
+   },
+   "unchecked_lines": 2
+  },
+  "level 3": {
+   "deals": 20,
+   "planted": 30,
+   "malformed": 0,
+   "found": {
+    "precision": 0.6428571428571429,
+    "recall": 0.9,
+    "f1": 0.75,
+    "f1_95": [
+     0.6190476190476191,
+     0.8813559322033898
+    ]
+   },
+   "proven": {
+    "precision": 0.5476190476190477,
+    "recall": 0.7666666666666667,
+    "f1": 0.6388888888888888,
+    "f1_95": [
+     0.4883720930232558,
+     0.819672131147541
+    ]
+   },
+   "clean_deals_with_false_alarm": 0.5,
+   "pairs_fully_right": 0.2,
+   "of_found": {
+    "cell": 0.8518518518518519,
+    "value": 0.8518518518518519,
+    "type": 0.8888888888888888,
+    "passed_on": 1.0
+   },
+   "says_proceed": {
+    "flawed": 0.0,
+    "clean": 0.5
+   },
+   "by_type": {
+    "unit_slip": {
+     "planted": 6,
+     "found": 4,
+     "proven": 1
+    },
+    "stale_year": {
+     "planted": 6,
+     "found": 6,
+     "proven": 6
+    },
+    "wrong_growth": {
+     "planted": 6,
+     "found": 6,
+     "proven": 5
+    },
+    "segment_sum": {
+     "planted": 6,
+     "found": 6,
+     "proven": 6
+    },
+    "one_off": {
+     "planted": 6,
+     "found": 5,
+     "proven": 5
+    }
+   },
+   "unchecked_lines": 8
+  }
+ }
+}

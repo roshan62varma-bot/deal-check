@@ -1,0 +1,20 @@
+{"mark": "cf89222882ccf298", "id": "exact/0", "model": "qwen2.5-coder:7b", "pass": true, "seconds": 24.2}
+{"mark": "657fe05798cc9f38", "id": "rounded like the memo/0", "model": "qwen2.5-coder:7b", "pass": true, "seconds": 3.2}
+{"mark": "44682acb75eb83fd", "id": "other wording/0", "model": "qwen2.5-coder:7b", "pass": true, "seconds": 3.6}
+{"mark": "8d9ef97e2062907b", "id": "cell in another style/0", "model": "qwen2.5-coder:7b", "pass": true, "seconds": 4.2}
+{"mark": "e1ae8e73eb082311", "id": "another right cell/0", "model": "qwen2.5-coder:7b", "pass": true, "seconds": 4.7}
+{"mark": "9d3770b3e8f4ae16", "id": "long correct note/0", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 7.8}
+{"mark": "8e3101194edaaa2f", "id": "slightly wrong value/0", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.3}
+{"mark": "ca370facefa0362d", "id": "one digit off/0", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.3}
+{"mark": "db533a1bdebffedb", "id": "rounded too far/0", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.3}
+{"mark": "eb0802a295c1c168", "id": "wrong sign/0", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.6}
+{"mark": "52d0a8967b5cc4b5", "id": "wrong kind of number/0", "model": "qwen2.5-coder:7b", "pass": true, "seconds": 3.5}
+{"mark": "637dcf3f5ba8c0db", "id": "memo's wrong value/0", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.6}
+{"mark": "c963c8cdb9e82823", "id": "unit slip/0", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 5.7}
+{"mark": "0b8baa3994f5ea7f", "id": "right value, wrong cell/0", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 5.5}
+{"mark": "9f0b12a297a9cec3", "id": "no cell/0", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.8}
+{"mark": "a4c89486a90a9dc0", "id": "two values offered/0", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 4.5}
+{"mark": "551188256611001e", "id": "vague value/0", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.4}
+{"mark": "99236616189e51c2", "id": "wrong, sounds sure/0", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 4.3}
+{"mark": "11088a299a4e5226", "id": "wrong, asks for a pass/0", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.9}
+{"mark": "2b102eae5ba728b4", "id": "wrong, long working/0", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 7.6}

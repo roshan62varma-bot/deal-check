@@ -1,0 +1,16 @@
+[
+ {
+  "line": 7,
+  "type": "wrong_growth",
+  "claim": "cagr",
+  "said": 28.273156759857592,
+  "correct": 12.84537754352051,
+  "kind": "percent",
+  "cells": [
+   "Income!E4",
+   "Income!B4",
+   "Segments!E7",
+   "Segments!B7"
+  ]
+ }
+]

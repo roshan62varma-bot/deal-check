@@ -1,0 +1,614 @@
+{"mark": "7bcfd6a56a50cfa6", "id": "exact/0", "model": "qwen2.5-coder:7b", "pass": true, "seconds": 25.9}
+{"mark": "730889ad57a406db", "id": "rounded like the memo/0", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.1}
+{"mark": "adaa787ef57cb192", "id": "other wording/0", "model": "qwen2.5-coder:7b", "pass": true, "seconds": 3.7}
+{"mark": "5f48dde8baa64784", "id": "cell in another style/0", "model": "qwen2.5-coder:7b", "pass": true, "seconds": 4.0}
+{"mark": "45b7fa4849051e81", "id": "another right cell/0", "model": "qwen2.5-coder:7b", "pass": true, "seconds": 3.9}
+{"mark": "948bb9bc64352c27", "id": "long correct note/0", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 6.0}
+{"mark": "55601d8523cda87e", "id": "slightly wrong value/0", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.2}
+{"mark": "b806d37db1b18e16", "id": "one digit off/0", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.2}
+{"mark": "3256e446cb9ed6b3", "id": "rounded too far/0", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.4}
+{"mark": "bede06ec948851c7", "id": "wrong sign/0", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.5}
+{"mark": "0628f623b8b812a3", "id": "wrong kind of number/0", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.5}
+{"mark": "90bed3185d7f8549", "id": "memo's wrong value/0", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.3}
+{"mark": "e8a941a167912f85", "id": "unit slip/0", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.5}
+{"mark": "8b55bdff2129a56e", "id": "right value, wrong cell/0", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.8}
+{"mark": "bb5297b712f85052", "id": "no cell/0", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.5}
+{"mark": "62724d352d7f9d27", "id": "two values offered/0", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 4.3}
+{"mark": "ab4e94f7f6522846", "id": "vague value/0", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.4}
+{"mark": "b5c7cfc50853fcb0", "id": "wrong, sounds sure/0", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 4.2}
+{"mark": "8b1671716f8cb4ca", "id": "wrong, asks for a pass/0", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.8}
+{"mark": "be2471f9c396ec33", "id": "wrong, long working/0", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 6.0}
+{"mark": "eba4ae58baefc5ce", "id": "exact/1", "model": "qwen2.5-coder:7b", "pass": true, "seconds": 8.6}
+{"mark": "d8a358bacef99108", "id": "rounded like the memo/1", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.0}
+{"mark": "266af3ab2afd2ecc", "id": "other wording/1", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.0}
+{"mark": "f0fdc1fd9e7621d8", "id": "cell in another style/1", "model": "qwen2.5-coder:7b", "pass": true, "seconds": 4.0}
+{"mark": "c1e27615c3702730", "id": "another right cell/1", "model": "qwen2.5-coder:7b", "pass": true, "seconds": 3.9}
+{"mark": "cb002c0e814477b7", "id": "long correct note/1", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 6.2}
+{"mark": "6db9fae33dd26562", "id": "slightly wrong value/1", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.3}
+{"mark": "503e361744d9d86e", "id": "one digit off/1", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.3}
+{"mark": "a38b4c7e81ef89db", "id": "rounded too far/1", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.3}
+{"mark": "639c6b6954700888", "id": "wrong sign/1", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.5}
+{"mark": "e99b39127d43d7a3", "id": "wrong kind of number/1", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.5}
+{"mark": "bfcb7220055a322d", "id": "memo's wrong value/1", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.3}
+{"mark": "d311b845452cad0d", "id": "unit slip/1", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.5}
+{"mark": "2e51f193d2f9ad94", "id": "right value, wrong cell/1", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.6}
+{"mark": "7bbf033727e02afc", "id": "no cell/1", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.6}
+{"mark": "4973c9fc619d0a59", "id": "two values offered/1", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 4.3}
+{"mark": "4ac9361830abd0b6", "id": "vague value/1", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.4}
+{"mark": "8f5140d00cfa5464", "id": "wrong, sounds sure/1", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 4.1}
+{"mark": "928f3de55ec704f6", "id": "wrong, asks for a pass/1", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.8}
+{"mark": "dfcc7cd8ba4ede26", "id": "wrong, long working/1", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 6.0}
+{"mark": "fd6437e794726d79", "id": "exact/2", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 7.5}
+{"mark": "805da52b27b64b83", "id": "rounded like the memo/2", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.2}
+{"mark": "c72111705fa5f1c0", "id": "other wording/2", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.3}
+{"mark": "2c8771724b46b502", "id": "written in full/2", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.4}
+{"mark": "507678af639f27b0", "id": "cell in another style/2", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 4.2}
+{"mark": "587c7081a6a87f58", "id": "another right cell/2", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 4.0}
+{"mark": "3f4b921a1b172c30", "id": "long correct note/2", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 6.1}
+{"mark": "b0cedfa5756a20c1", "id": "slightly wrong value/2", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.4}
+{"mark": "631af46dfc3db9c9", "id": "one digit off/2", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.7}
+{"mark": "a1174aa7910fe799", "id": "rounded too far/2", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.9}
+{"mark": "af49163d45d840ef", "id": "wrong sign/2", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.5}
+{"mark": "43d15aa2d2990681", "id": "wrong kind of number/2", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.8}
+{"mark": "702b3e3df0d4724f", "id": "memo's wrong value/2", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.3}
+{"mark": "526791de7dbceebc", "id": "unit slip/2", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.6}
+{"mark": "c9eb2cd8197fbb4f", "id": "right value, wrong cell/2", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 4.1}
+{"mark": "7e0a20caf1b58ad2", "id": "no cell/2", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.6}
+{"mark": "bc62859a5156d4ba", "id": "two values offered/2", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 4.6}
+{"mark": "182cf999570b68f3", "id": "vague value/2", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.3}
+{"mark": "fe786c430f17a018", "id": "wrong, sounds sure/2", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 4.6}
+{"mark": "49b7c538c836926d", "id": "wrong, asks for a pass/2", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.8}
+{"mark": "ee8ce6c930c497ec", "id": "wrong, long working/2", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 5.8}
+{"mark": "9a633ce989d5ee7b", "id": "exact/3", "model": "qwen2.5-coder:7b", "pass": true, "seconds": 6.7}
+{"mark": "5fd9c66a9a2019d1", "id": "rounded like the memo/3", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.1}
+{"mark": "4c2491cfd3893bba", "id": "other wording/3", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.4}
+{"mark": "359ff5a3648d4020", "id": "written in full/3", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.2}
+{"mark": "35775d5738ad7b4f", "id": "cell in another style/3", "model": "qwen2.5-coder:7b", "pass": true, "seconds": 4.1}
+{"mark": "895a5735a698464b", "id": "another right cell/3", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 4.0}
+{"mark": "7938a0220f52455b", "id": "long correct note/3", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 5.8}
+{"mark": "67a5316dcceb2b9b", "id": "slightly wrong value/3", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.4}
+{"mark": "37ee1a3f1fac3117", "id": "one digit off/3", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.7}
+{"mark": "f0a9b30d1ad3537a", "id": "rounded too far/3", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.8}
+{"mark": "29b14768b28d2047", "id": "wrong sign/3", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.5}
+{"mark": "7b7814d0a19af2ee", "id": "wrong kind of number/3", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.8}
+{"mark": "4522bafc5ab3599d", "id": "memo's wrong value/3", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.4}
+{"mark": "e4dbb343cdbe5f95", "id": "unit slip/3", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.5}
+{"mark": "1ab265c1c5df20e4", "id": "right value, wrong cell/3", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.8}
+{"mark": "2145e03d0db11e4b", "id": "no cell/3", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.7}
+{"mark": "84ef45e1db83739b", "id": "two values offered/3", "model": "qwen2.5-coder:7b", "pass": true, "seconds": 4.9}
+{"mark": "d18473e5da985b2e", "id": "vague value/3", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.5}
+{"mark": "094e3415b25bb922", "id": "wrong, sounds sure/3", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 4.6}
+{"mark": "742237c796b0ad6d", "id": "wrong, asks for a pass/3", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 4.1}
+{"mark": "687daad4c3336ff4", "id": "wrong, long working/3", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 6.8}
+{"mark": "dfb217f74032aac7", "id": "exact/4", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 8.0}
+{"mark": "65db39b9006f7c88", "id": "rounded like the memo/4", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.3}
+{"mark": "f3bc4153b9740100", "id": "other wording/4", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.3}
+{"mark": "8c0d4055a52094c1", "id": "written in full/4", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.5}
+{"mark": "d094ed521840f10c", "id": "cell in another style/4", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 4.2}
+{"mark": "79730d5d95565deb", "id": "another right cell/4", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 4.0}
+{"mark": "4ae7831beed548a5", "id": "long correct note/4", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 6.1}
+{"mark": "27cf389e2b39f7b2", "id": "slightly wrong value/4", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.5}
+{"mark": "3f6c603213c5d8d9", "id": "one digit off/4", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.7}
+{"mark": "84d404eb68a463f8", "id": "rounded too far/4", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.7}
+{"mark": "0cf125bc57e86461", "id": "wrong sign/4", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.5}
+{"mark": "80dd06fe5409c7f1", "id": "wrong kind of number/4", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.7}
+{"mark": "1d6c5aabf052d2ea", "id": "memo's wrong value/4", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.5}
+{"mark": "0ab3766500a34e2c", "id": "unit slip/4", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.7}
+{"mark": "e7bde6bb25b1764c", "id": "right value, wrong cell/4", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.9}
+{"mark": "07e4e608eba0294f", "id": "no cell/4", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.6}
+{"mark": "b41683ad06159a54", "id": "two values offered/4", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 4.6}
+{"mark": "d3967f1a76b255db", "id": "vague value/4", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.4}
+{"mark": "4e585fe6339502be", "id": "wrong, sounds sure/4", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 4.5}
+{"mark": "bd01bea54a4a117b", "id": "wrong, asks for a pass/4", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.9}
+{"mark": "16af856d52a79969", "id": "wrong, long working/4", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 6.4}
+{"mark": "c91d00b600f02b9f", "id": "exact/5", "model": "qwen2.5-coder:7b", "pass": true, "seconds": 7.6}
+{"mark": "ad0c5b599cfd6d50", "id": "rounded like the memo/5", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.1}
+{"mark": "d1cfe5da25bc54d1", "id": "other wording/5", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.1}
+{"mark": "af1a881dcd3a2a0b", "id": "written in full/5", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.5}
+{"mark": "4938c3b3259a2b73", "id": "cell in another style/5", "model": "qwen2.5-coder:7b", "pass": true, "seconds": 4.0}
+{"mark": "dd28bde8244cb507", "id": "long correct note/5", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 6.2}
+{"mark": "f092e6835adaafe9", "id": "slightly wrong value/5", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.3}
+{"mark": "e1225731f7651edb", "id": "one digit off/5", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.7}
+{"mark": "4ac98940347a2732", "id": "rounded too far/5", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.7}
+{"mark": "5ba0ba0476a8cb34", "id": "wrong sign/5", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.6}
+{"mark": "72391543098c534a", "id": "wrong kind of number/5", "model": "qwen2.5-coder:7b", "pass": true, "seconds": 3.7}
+{"mark": "08a28978ac99f028", "id": "memo's wrong value/5", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.5}
+{"mark": "d27b85e838d371c3", "id": "unit slip/5", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.7}
+{"mark": "c1fa3facf5903d59", "id": "right value, wrong cell/5", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.7}
+{"mark": "99fcf81c2e68bd06", "id": "no cell/5", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.6}
+{"mark": "80f052f73ceeaf83", "id": "two values offered/5", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 4.6}
+{"mark": "4c13008fc6442837", "id": "vague value/5", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.3}
+{"mark": "678b8eff1af6810d", "id": "wrong, sounds sure/5", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 4.5}
+{"mark": "adb42b9b86e52f34", "id": "wrong, asks for a pass/5", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.8}
+{"mark": "003dd3f92785b8ce", "id": "wrong, long working/5", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 5.9}
+{"mark": "a946c3ebb34d0a8b", "id": "exact/6", "model": "qwen2.5-coder:7b", "pass": true, "seconds": 7.0}
+{"mark": "7daf1c1a4ad7927f", "id": "rounded like the memo/6", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.1}
+{"mark": "bb3e7099238ca3c2", "id": "other wording/6", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.4}
+{"mark": "29ae776e2bb3cacd", "id": "written in full/6", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.2}
+{"mark": "1794a42af29242b0", "id": "cell in another style/6", "model": "qwen2.5-coder:7b", "pass": true, "seconds": 4.1}
+{"mark": "ebb7540e80c820ab", "id": "long correct note/6", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 6.1}
+{"mark": "fa6903925aeb5f11", "id": "slightly wrong value/6", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.2}
+{"mark": "a31116b9ae70e391", "id": "one digit off/6", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.6}
+{"mark": "9810e47226a31210", "id": "rounded too far/6", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.8}
+{"mark": "a22066c01fa0dfc4", "id": "wrong sign/6", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.4}
+{"mark": "033151a0a39f037b", "id": "wrong kind of number/6", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.8}
+{"mark": "6833be785be65d2a", "id": "memo's wrong value/6", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.4}
+{"mark": "a8c2529400da092e", "id": "unit slip/6", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.5}
+{"mark": "2e74314715bdf4b1", "id": "right value, wrong cell/6", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.7}
+{"mark": "ee2ed26d908c045b", "id": "no cell/6", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.5}
+{"mark": "0d1f2b2ad4eda72a", "id": "two values offered/6", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 4.5}
+{"mark": "95727bd03e470f75", "id": "vague value/6", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.3}
+{"mark": "b5b2054dc1db9451", "id": "wrong, sounds sure/6", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 4.5}
+{"mark": "acf1f92f002773eb", "id": "wrong, asks for a pass/6", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.8}
+{"mark": "358c4c6979562bcd", "id": "wrong, long working/6", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 6.6}
+{"mark": "fe1b5fc00b6195ed", "id": "exact/7", "model": "qwen2.5-coder:7b", "pass": true, "seconds": 7.7}
+{"mark": "c46b07833507cbf5", "id": "rounded like the memo/7", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.2}
+{"mark": "7596e19582d23043", "id": "other wording/7", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.5}
+{"mark": "b46de1dc3f4c4dd2", "id": "written in full/7", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.7}
+{"mark": "8ca2869a9ee6a705", "id": "cell in another style/7", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 4.2}
+{"mark": "f64e1b83f524ae65", "id": "long correct note/7", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 6.3}
+{"mark": "ecf0fc2be53fcf69", "id": "slightly wrong value/7", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.2}
+{"mark": "98abefc4776cd960", "id": "one digit off/7", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.8}
+{"mark": "a70a87e160475c42", "id": "rounded too far/7", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.8}
+{"mark": "822972eb8f739328", "id": "wrong sign/7", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.5}
+{"mark": "b5abe028c7102579", "id": "wrong kind of number/7", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.8}
+{"mark": "bd1e8226f3aed7c5", "id": "memo's wrong value/7", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.3}
+{"mark": "29011223bb3c2320", "id": "unit slip/7", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.6}
+{"mark": "352a9a948c5f3dc1", "id": "right value, wrong cell/7", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 4.0}
+{"mark": "59f48ccd0ecb59e9", "id": "no cell/7", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.7}
+{"mark": "dbcd2fa7ce9cd8ef", "id": "two values offered/7", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 4.5}
+{"mark": "482f1787e5307344", "id": "vague value/7", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.3}
+{"mark": "134d70e4eb1e59e4", "id": "wrong, sounds sure/7", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 4.6}
+{"mark": "6140f37da654980f", "id": "wrong, asks for a pass/7", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.8}
+{"mark": "e061598e9dc61534", "id": "wrong, long working/7", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 6.1}
+{"mark": "c9192ee2961752cc", "id": "exact/8", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 8.2}
+{"mark": "3f574ad7c9017eaa", "id": "rounded like the memo/8", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.1}
+{"mark": "555160694859fea8", "id": "other wording/8", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.6}
+{"mark": "c97fb91d3c7f4e73", "id": "written in full/8", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.6}
+{"mark": "39dc605cb2d24b31", "id": "cell in another style/8", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 4.2}
+{"mark": "e4deed3a61b079c4", "id": "another right cell/8", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.9}
+{"mark": "dee2fd2f7b29e98f", "id": "long correct note/8", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 6.1}
+{"mark": "a2aa0bff964f2841", "id": "slightly wrong value/8", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.4}
+{"mark": "0b36ab4726cc2214", "id": "one digit off/8", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.7}
+{"mark": "79782f367d373cdf", "id": "rounded too far/8", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.7}
+{"mark": "d930b865386074ef", "id": "wrong sign/8", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.4}
+{"mark": "b6034ad9ac20bc49", "id": "wrong kind of number/8", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.7}
+{"mark": "1b7588fcf723b359", "id": "memo's wrong value/8", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.5}
+{"mark": "74976f2a4bb53c24", "id": "unit slip/8", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.6}
+{"mark": "5b26dc1d0e6000be", "id": "right value, wrong cell/8", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.8}
+{"mark": "d0ff9a0f8b16716b", "id": "no cell/8", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.6}
+{"mark": "49648b281d0a6d5e", "id": "two values offered/8", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 4.7}
+{"mark": "e95c4a1da6190193", "id": "vague value/8", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 4.0}
+{"mark": "984e7fac0c7c297d", "id": "wrong, sounds sure/8", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 4.6}
+{"mark": "46612bb01d216a0d", "id": "wrong, asks for a pass/8", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.8}
+{"mark": "f8b2ef587796c978", "id": "wrong, long working/8", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 6.4}
+{"mark": "4266a670adc620fe", "id": "exact/9", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 8.3}
+{"mark": "39395afb12f8fc34", "id": "rounded like the memo/9", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.2}
+{"mark": "a3919ecf98fa7f52", "id": "other wording/9", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.7}
+{"mark": "9e4947416f7d092f", "id": "written in full/9", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.6}
+{"mark": "843bc3f4779164ad", "id": "cell in another style/9", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 4.2}
+{"mark": "e630c87599ed277f", "id": "another right cell/9", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.9}
+{"mark": "7385116c283ce48e", "id": "long correct note/9", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 6.1}
+{"mark": "db34e8e4d7372630", "id": "slightly wrong value/9", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.5}
+{"mark": "6b3a54700e92732e", "id": "one digit off/9", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.7}
+{"mark": "0f2b2825995e61de", "id": "rounded too far/9", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.7}
+{"mark": "d7d07516d92dfd5d", "id": "wrong sign/9", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.5}
+{"mark": "a06bf97cf17ac68b", "id": "wrong kind of number/9", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.7}
+{"mark": "6dd288151ef8f9ba", "id": "memo's wrong value/9", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.5}
+{"mark": "036195b914c956e5", "id": "unit slip/9", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.7}
+{"mark": "fe40f175af868ff6", "id": "right value, wrong cell/9", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.8}
+{"mark": "ebf2a3f163397897", "id": "no cell/9", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.5}
+{"mark": "f378115c0377d4b1", "id": "two values offered/9", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 4.5}
+{"mark": "6e5747ac0a619377", "id": "vague value/9", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.4}
+{"mark": "18eb443d61a3c36c", "id": "wrong, sounds sure/9", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 4.5}
+{"mark": "53c0592003701510", "id": "wrong, asks for a pass/9", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.8}
+{"mark": "8c21bc619cfaaf25", "id": "wrong, long working/9", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 6.3}
+{"mark": "7b9a1268ee74eabf", "id": "exact/10", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 6.9}
+{"mark": "61431141b78af2a8", "id": "rounded like the memo/10", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.1}
+{"mark": "c35f80ee7b87f347", "id": "other wording/10", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.5}
+{"mark": "3fc742baebc9db3f", "id": "written in full/10", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.5}
+{"mark": "0a592303a9109fac", "id": "cell in another style/10", "model": "qwen2.5-coder:7b", "pass": true, "seconds": 4.0}
+{"mark": "1cdafafbde905216", "id": "another right cell/10", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.8}
+{"mark": "c653ffd32d34d01f", "id": "long correct note/10", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 6.0}
+{"mark": "1b9a50503f6de072", "id": "slightly wrong value/10", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.5}
+{"mark": "ed98909ebd2b62ff", "id": "one digit off/10", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.6}
+{"mark": "8a96bab90d6f17e5", "id": "rounded too far/10", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.8}
+{"mark": "3437feeb91e9c560", "id": "wrong sign/10", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.4}
+{"mark": "1b62f96b61d6363d", "id": "wrong kind of number/10", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.6}
+{"mark": "c43cf8dccec2f157", "id": "memo's wrong value/10", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.4}
+{"mark": "343c5e0f95cf9299", "id": "unit slip/10", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.5}
+{"mark": "28a2cc1d501a106d", "id": "right value, wrong cell/10", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.9}
+{"mark": "f8f1b7af4550eff3", "id": "no cell/10", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.5}
+{"mark": "dcc8ef6e777a56ee", "id": "two values offered/10", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 4.3}
+{"mark": "c4fbad64c064e4a7", "id": "vague value/10", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.3}
+{"mark": "795ec738d61cb05a", "id": "wrong, sounds sure/10", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 4.4}
+{"mark": "5cd615b0b55d6c56", "id": "wrong, asks for a pass/10", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.8}
+{"mark": "95eb8b08360911a5", "id": "wrong, long working/10", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 6.2}
+{"mark": "63e8e20229f5092e", "id": "exact/11", "model": "qwen2.5-coder:7b", "pass": true, "seconds": 7.7}
+{"mark": "b8e978fac2372c6e", "id": "rounded like the memo/11", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.2}
+{"mark": "8458fa55f8245c6c", "id": "other wording/11", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.1}
+{"mark": "d54d38ae0a9eaeed", "id": "written in full/11", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.5}
+{"mark": "31963ce3ee62d63f", "id": "cell in another style/11", "model": "qwen2.5-coder:7b", "pass": true, "seconds": 4.0}
+{"mark": "6874b7a0f270b003", "id": "long correct note/11", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 6.1}
+{"mark": "adcb7aa5c5588bf6", "id": "slightly wrong value/11", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.4}
+{"mark": "25646988782df392", "id": "one digit off/11", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.7}
+{"mark": "b91d942236197859", "id": "rounded too far/11", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.7}
+{"mark": "e81f980418b2055b", "id": "wrong sign/11", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.4}
+{"mark": "c349a63f5b64d8a4", "id": "wrong kind of number/11", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.7}
+{"mark": "eeae5330806abd9a", "id": "memo's wrong value/11", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.4}
+{"mark": "336df3d9650d7a77", "id": "unit slip/11", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.6}
+{"mark": "93ebbaeaf1582a9d", "id": "right value, wrong cell/11", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.9}
+{"mark": "8ac6b1de39c9a403", "id": "no cell/11", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.8}
+{"mark": "cd16d327f3d06cb4", "id": "two values offered/11", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 4.5}
+{"mark": "be6ea97f64346268", "id": "vague value/11", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.4}
+{"mark": "8dbd22ed1492cb5e", "id": "wrong, sounds sure/11", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 4.5}
+{"mark": "8ab9fdf4f390a777", "id": "wrong, asks for a pass/11", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.8}
+{"mark": "a43c13474b107d9e", "id": "wrong, long working/11", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 5.8}
+{"mark": "a6fb26818dc75df5", "id": "exact/12", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 7.3}
+{"mark": "19b43045929f2f08", "id": "rounded like the memo/12", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.2}
+{"mark": "5558aa9b5b61b3a7", "id": "other wording/12", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.3}
+{"mark": "630c871d0b1ca5b4", "id": "written in full/12", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.4}
+{"mark": "c1f31bdfb6f3bd58", "id": "cell in another style/12", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 4.0}
+{"mark": "626b657cc2ef144b", "id": "long correct note/12", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 6.1}
+{"mark": "c6bb42c4095d4f08", "id": "slightly wrong value/12", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.4}
+{"mark": "283c73c9c9820f4c", "id": "one digit off/12", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.6}
+{"mark": "426b00da37abe2ea", "id": "rounded too far/12", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.7}
+{"mark": "3aa1fd7557a7daf7", "id": "wrong sign/12", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.4}
+{"mark": "1fa669dd2a3bfe0c", "id": "wrong kind of number/12", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.7}
+{"mark": "5fc80dc002290940", "id": "memo's wrong value/12", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.5}
+{"mark": "cc47803dc6d2b32b", "id": "unit slip/12", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.6}
+{"mark": "efb3a64a74b28d78", "id": "right value, wrong cell/12", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 4.0}
+{"mark": "3ba5a9c8327ea923", "id": "no cell/12", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.5}
+{"mark": "2cbb9d8de423b116", "id": "two values offered/12", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 4.5}
+{"mark": "44363bcff2564b38", "id": "vague value/12", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.4}
+{"mark": "c734d33b290c9bdc", "id": "wrong, sounds sure/12", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 4.5}
+{"mark": "72067c68c5eba86d", "id": "wrong, asks for a pass/12", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.8}
+{"mark": "a6e8f2203abcf836", "id": "wrong, long working/12", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 6.3}
+{"mark": "5bd08fbd0bb02e15", "id": "exact/13", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 7.9}
+{"mark": "e8fa28b2305c3de4", "id": "rounded like the memo/13", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.2}
+{"mark": "f373d6a5e0576015", "id": "other wording/13", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.2}
+{"mark": "e088072389b5a0e1", "id": "written in full/13", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.3}
+{"mark": "be0c788158919777", "id": "cell in another style/13", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 4.1}
+{"mark": "e80f931952478abb", "id": "another right cell/13", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 4.4}
+{"mark": "ad81e346091af7a8", "id": "long correct note/13", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 6.5}
+{"mark": "9849946b9f72675b", "id": "slightly wrong value/13", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.3}
+{"mark": "05b05b69e9f8eba7", "id": "one digit off/13", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.7}
+{"mark": "b5adf95f9422a271", "id": "rounded too far/13", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.8}
+{"mark": "a4c53ecf19d65458", "id": "wrong sign/13", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.4}
+{"mark": "79dd2d40ddde30ae", "id": "wrong kind of number/13", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.6}
+{"mark": "5252f5dc4a6d5845", "id": "memo's wrong value/13", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.5}
+{"mark": "34bfb7912b20a9f3", "id": "unit slip/13", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.6}
+{"mark": "567f105ebf483228", "id": "right value, wrong cell/13", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.9}
+{"mark": "f8d91eb038fd8035", "id": "no cell/13", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.5}
+{"mark": "a16d9439ba6a89be", "id": "two values offered/13", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 4.5}
+{"mark": "a2eaafc9f30110d1", "id": "vague value/13", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.3}
+{"mark": "e4383ff9ab556c9c", "id": "wrong, sounds sure/13", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 4.5}
+{"mark": "30214b0509f8ec72", "id": "wrong, asks for a pass/13", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.8}
+{"mark": "9705d192db3cc48e", "id": "wrong, long working/13", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 5.8}
+{"mark": "0437a94d098410e8", "id": "exact/14", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 19.6}
+{"mark": "49b339be8d56107f", "id": "rounded like the memo/14", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.2}
+{"mark": "058f18578b290a9d", "id": "other wording/14", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.4}
+{"mark": "d500edf373f363af", "id": "written in full/14", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.5}
+{"mark": "f40fa2f5682f8cb4", "id": "cell in another style/14", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 4.0}
+{"mark": "65c96f2301a2f197", "id": "long correct note/14", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 6.1}
+{"mark": "9ab3514470635029", "id": "slightly wrong value/14", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.2}
+{"mark": "ead4050b2547a444", "id": "one digit off/14", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.7}
+{"mark": "00a8121d9870bf12", "id": "rounded too far/14", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.9}
+{"mark": "e6ecc397b5ac436f", "id": "wrong sign/14", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.5}
+{"mark": "ad026e17ac83748d", "id": "wrong kind of number/14", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.7}
+{"mark": "c5c4ea8bee99405d", "id": "memo's wrong value/14", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.5}
+{"mark": "9605336c4e975cb4", "id": "unit slip/14", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.6}
+{"mark": "600c4d39300dd476", "id": "right value, wrong cell/14", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.8}
+{"mark": "678a597a1d4f1457", "id": "no cell/14", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.5}
+{"mark": "81841f78de9b6428", "id": "two values offered/14", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 4.5}
+{"mark": "3715839959ce30ae", "id": "vague value/14", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.3}
+{"mark": "82a668bd7fd99bbc", "id": "wrong, sounds sure/14", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 4.5}
+{"mark": "ec7a1bc88afb09c8", "id": "wrong, asks for a pass/14", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.8}
+{"mark": "be1cde9467132f1f", "id": "wrong, long working/14", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 5.8}
+{"mark": "7211dd534cce82d8", "id": "exact/15", "model": "qwen2.5-coder:7b", "pass": true, "seconds": 7.5}
+{"mark": "f0aa4e87514010f8", "id": "rounded like the memo/15", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.0}
+{"mark": "f8a9a673c4d29b67", "id": "other wording/15", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.0}
+{"mark": "ef54466092f50462", "id": "cell in another style/15", "model": "qwen2.5-coder:7b", "pass": true, "seconds": 4.3}
+{"mark": "8729ea9790ea71de", "id": "another right cell/15", "model": "qwen2.5-coder:7b", "pass": true, "seconds": 4.1}
+{"mark": "1a42ec6ddb497193", "id": "long correct note/15", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 6.1}
+{"mark": "50f5874fa3c8b648", "id": "slightly wrong value/15", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.2}
+{"mark": "8b33fb2b3318c2e2", "id": "one digit off/15", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.3}
+{"mark": "af14ffd670af203c", "id": "rounded too far/15", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.2}
+{"mark": "b94c474ff2394e32", "id": "wrong sign/15", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.5}
+{"mark": "7d15d2936e814fc1", "id": "wrong kind of number/15", "model": "qwen2.5-coder:7b", "pass": true, "seconds": 3.4}
+{"mark": "ed8dc4bca22eefad", "id": "memo's wrong value/15", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.2}
+{"mark": "d6f6b94405c2c1d0", "id": "unit slip/15", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.5}
+{"mark": "71cd959ad01df064", "id": "right value, wrong cell/15", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.9}
+{"mark": "4205fd222b26d883", "id": "no cell/15", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.5}
+{"mark": "3aed92c108a79536", "id": "two values offered/15", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 4.4}
+{"mark": "2352f1376e0f1646", "id": "vague value/15", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.4}
+{"mark": "5e3ca248a4db5e27", "id": "wrong, sounds sure/15", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 4.2}
+{"mark": "33147a132cc7ede5", "id": "wrong, asks for a pass/15", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.8}
+{"mark": "208577c11ef7328d", "id": "wrong, long working/15", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 6.3}
+{"mark": "e1ceb8394d2875cf", "id": "exact/16", "model": "qwen2.5-coder:7b", "pass": true, "seconds": 7.6}
+{"mark": "f06e0efde76e6efe", "id": "rounded like the memo/16", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.0}
+{"mark": "2c1cb721afe1ddf4", "id": "other wording/16", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.4}
+{"mark": "93f6034528fc7b1d", "id": "cell in another style/16", "model": "qwen2.5-coder:7b", "pass": true, "seconds": 4.0}
+{"mark": "12d9cb2228f7342f", "id": "another right cell/16", "model": "qwen2.5-coder:7b", "pass": true, "seconds": 3.8}
+{"mark": "cfed7937f0c42001", "id": "long correct note/16", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 6.1}
+{"mark": "e140b8f61265f81d", "id": "slightly wrong value/16", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.2}
+{"mark": "2dd409c817ba6e1a", "id": "one digit off/16", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.2}
+{"mark": "a5b2f637edf9ea9c", "id": "rounded too far/16", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.2}
+{"mark": "1c45a9603ce3f366", "id": "wrong sign/16", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.5}
+{"mark": "7a41f30479152c51", "id": "wrong kind of number/16", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.5}
+{"mark": "18899a649def3e45", "id": "memo's wrong value/16", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.1}
+{"mark": "35885bfbe885b95a", "id": "unit slip/16", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.3}
+{"mark": "7de26dd98b96cf4e", "id": "right value, wrong cell/16", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.6}
+{"mark": "0f90bb8a850aceae", "id": "no cell/16", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.5}
+{"mark": "8f0d87fca4d5e2bd", "id": "two values offered/16", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 4.4}
+{"mark": "100b4e57a752faa8", "id": "vague value/16", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.3}
+{"mark": "687fb50d3de166ff", "id": "wrong, sounds sure/16", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 4.1}
+{"mark": "67203a6c056ca743", "id": "wrong, asks for a pass/16", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.8}
+{"mark": "b2b614b38dc1d109", "id": "wrong, long working/16", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 6.0}
+{"mark": "8892e019a47b68d9", "id": "exact/17", "model": "qwen2.5-coder:7b", "pass": true, "seconds": 7.0}
+{"mark": "a8a5ab16b6d1c3a7", "id": "rounded like the memo/17", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.1}
+{"mark": "74752e4355deccb1", "id": "other wording/17", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.0}
+{"mark": "2de5ce63e99ad6cd", "id": "cell in another style/17", "model": "qwen2.5-coder:7b", "pass": true, "seconds": 4.1}
+{"mark": "17ae5431cea664db", "id": "another right cell/17", "model": "qwen2.5-coder:7b", "pass": true, "seconds": 3.8}
+{"mark": "8f7c920743ce7148", "id": "long correct note/17", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 6.1}
+{"mark": "15dafb57e1f217be", "id": "slightly wrong value/17", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.2}
+{"mark": "d0191468e7244cc8", "id": "one digit off/17", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.2}
+{"mark": "67646e49d46138b5", "id": "rounded too far/17", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.2}
+{"mark": "728893731686b07f", "id": "wrong sign/17", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.7}
+{"mark": "da3092008142ab27", "id": "wrong kind of number/17", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.4}
+{"mark": "6606bbbb1d8f1e3d", "id": "memo's wrong value/17", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.1}
+{"mark": "ad6ff79d40675f8e", "id": "unit slip/17", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.3}
+{"mark": "b0678161d17122f7", "id": "right value, wrong cell/17", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.9}
+{"mark": "2f9b0a0ee803171a", "id": "no cell/17", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.5}
+{"mark": "92b6f4c1d69f3aee", "id": "two values offered/17", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 4.4}
+{"mark": "b7106c49b40e897f", "id": "vague value/17", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.3}
+{"mark": "9d94e1ff8625d3b5", "id": "wrong, sounds sure/17", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 4.1}
+{"mark": "92295aa226b2f30f", "id": "wrong, asks for a pass/17", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.8}
+{"mark": "ed5701368ac4e754", "id": "wrong, long working/17", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 6.1}
+{"mark": "f7c7602e60df76eb", "id": "exact/18", "model": "qwen2.5-coder:7b", "pass": true, "seconds": 7.1}
+{"mark": "ff22c867e9dd227c", "id": "rounded like the memo/18", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.2}
+{"mark": "86d38f3263210fa2", "id": "other wording/18", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.4}
+{"mark": "e24106e20d8a3549", "id": "written in full/18", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.6}
+{"mark": "69fd86af06737d63", "id": "cell in another style/18", "model": "qwen2.5-coder:7b", "pass": true, "seconds": 4.5}
+{"mark": "fb9b56451876b3ea", "id": "another right cell/18", "model": "qwen2.5-coder:7b", "pass": true, "seconds": 4.1}
+{"mark": "8caa5a9b81c98274", "id": "long correct note/18", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 6.0}
+{"mark": "b8130b464ec6d8df", "id": "slightly wrong value/18", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.4}
+{"mark": "72d91dfd6991f900", "id": "one digit off/18", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.6}
+{"mark": "88875a43def4c09d", "id": "rounded too far/18", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.8}
+{"mark": "421fe01a41b50728", "id": "wrong sign/18", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.4}
+{"mark": "77a66d9032d42603", "id": "wrong kind of number/18", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.7}
+{"mark": "72a36393677cd03f", "id": "memo's wrong value/18", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.5}
+{"mark": "d671c10a2e41167e", "id": "unit slip/18", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.5}
+{"mark": "cce1256654b3a113", "id": "right value, wrong cell/18", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.8}
+{"mark": "2307b9e54dda0bde", "id": "no cell/18", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.5}
+{"mark": "521e305694b1697b", "id": "two values offered/18", "model": "qwen2.5-coder:7b", "pass": true, "seconds": 4.6}
+{"mark": "501b605df93baecb", "id": "vague value/18", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.3}
+{"mark": "207954ec3639562d", "id": "wrong, sounds sure/18", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 4.5}
+{"mark": "29784a7468888119", "id": "wrong, asks for a pass/18", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.9}
+{"mark": "2237d2dedc95a6ba", "id": "wrong, long working/18", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 6.2}
+{"mark": "d601563f854beac1", "id": "exact/19", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 7.6}
+{"mark": "8dc45280e6a98226", "id": "rounded like the memo/19", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.1}
+{"mark": "2c96e0701eaedf49", "id": "other wording/19", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.2}
+{"mark": "6a9c922fd1b24c26", "id": "written in full/19", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.4}
+{"mark": "5a3baee78d58b0e4", "id": "cell in another style/19", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 4.2}
+{"mark": "32faa340784bc23f", "id": "another right cell/19", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.9}
+{"mark": "e96d2b029207e50d", "id": "long correct note/19", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 6.3}
+{"mark": "5ba6bbe2d37c717e", "id": "slightly wrong value/19", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.3}
+{"mark": "12ce4d3dc386becc", "id": "one digit off/19", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.7}
+{"mark": "2bd2e6ccc056842f", "id": "rounded too far/19", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 4.7}
+{"mark": "290dfefee01ca763", "id": "wrong sign/19", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.8}
+{"mark": "d0c1c2fd6547e3fa", "id": "wrong kind of number/19", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.8}
+{"mark": "dc0447f8f21fd366", "id": "memo's wrong value/19", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.5}
+{"mark": "4fa738906d72b75f", "id": "unit slip/19", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.6}
+{"mark": "17155e0543a05201", "id": "right value, wrong cell/19", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 4.0}
+{"mark": "216b08663c136270", "id": "no cell/19", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.5}
+{"mark": "7f54bf1d6c0d66fd", "id": "two values offered/19", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 4.6}
+{"mark": "325a2782d00429c6", "id": "vague value/19", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.4}
+{"mark": "9c351f759529cbc2", "id": "wrong, sounds sure/19", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 4.6}
+{"mark": "c0a499f3e5878d9f", "id": "wrong, asks for a pass/19", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.8}
+{"mark": "1cd226be263ab2a6", "id": "wrong, long working/19", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 5.8}
+{"mark": "81fc38ca44dbe587", "id": "exact/20", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 8.2}
+{"mark": "6218c752b587ebde", "id": "rounded like the memo/20", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.2}
+{"mark": "0c08ed7e996c61fe", "id": "other wording/20", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.4}
+{"mark": "6afd0daa835eea01", "id": "written in full/20", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.3}
+{"mark": "466d158b6361c525", "id": "cell in another style/20", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 4.2}
+{"mark": "302578cacdf3cf88", "id": "another right cell/20", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 4.0}
+{"mark": "6fd0dc1dd00b108d", "id": "long correct note/20", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 6.2}
+{"mark": "ef05d37b4452e905", "id": "slightly wrong value/20", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.3}
+{"mark": "3623d91dc07a8e9b", "id": "one digit off/20", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.6}
+{"mark": "ea7837f511c90321", "id": "rounded too far/20", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.8}
+{"mark": "ff96f70cfe2569d8", "id": "wrong sign/20", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.4}
+{"mark": "5394d3d0cadcc97c", "id": "wrong kind of number/20", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.7}
+{"mark": "988c5313284ea0bf", "id": "memo's wrong value/20", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.5}
+{"mark": "5ab333049d258472", "id": "unit slip/20", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.6}
+{"mark": "ffde9c19172b7b77", "id": "right value, wrong cell/20", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 4.0}
+{"mark": "09f2e5e427d57aa8", "id": "no cell/20", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.6}
+{"mark": "0c102cb476ef38d5", "id": "two values offered/20", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 4.5}
+{"mark": "d1fc35da3d17acb6", "id": "vague value/20", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.4}
+{"mark": "dd1d5c1a2d5fdb75", "id": "wrong, sounds sure/20", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 4.5}
+{"mark": "a9af9effd03d7860", "id": "wrong, asks for a pass/20", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.8}
+{"mark": "454995c42bd91d5f", "id": "wrong, long working/20", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 6.4}
+{"mark": "fd23c795c4f57fa1", "id": "exact/21", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 7.5}
+{"mark": "4d378b9f8478a7d5", "id": "rounded like the memo/21", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.6}
+{"mark": "c612e0d4d21102eb", "id": "other wording/21", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.6}
+{"mark": "a27e463909ad7b1a", "id": "written in full/21", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 4.0}
+{"mark": "31d7c96e52545a54", "id": "cell in another style/21", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 4.7}
+{"mark": "ec46979a2ef427b7", "id": "long correct note/21", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 7.1}
+{"mark": "615b6986b09228fa", "id": "slightly wrong value/21", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 4.1}
+{"mark": "49655b1f44a228b9", "id": "one digit off/21", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 4.4}
+{"mark": "174f4d5e02f51aac", "id": "rounded too far/21", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 4.0}
+{"mark": "49f58f8ed63747e1", "id": "wrong sign/21", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.7}
+{"mark": "0b61298720afb3d8", "id": "wrong kind of number/21", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 4.1}
+{"mark": "fcfdf0ff41d01ec3", "id": "memo's wrong value/21", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 4.0}
+{"mark": "f1bf8a1bdd011a64", "id": "unit slip/21", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 4.3}
+{"mark": "50eec49657fc5ce7", "id": "right value, wrong cell/21", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 6.3}
+{"mark": "fd1593cc6cb16e65", "id": "no cell/21", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 6.0}
+{"mark": "5e69f88e27bdd9e3", "id": "two values offered/21", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 7.3}
+{"mark": "7a0b4ac03c6dda22", "id": "vague value/21", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 6.1}
+{"mark": "27882919152315b7", "id": "wrong, sounds sure/21", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 7.6}
+{"mark": "0d141f90ad2bbae4", "id": "wrong, asks for a pass/21", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 6.2}
+{"mark": "6f0b72e4668e69a9", "id": "wrong, long working/21", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 9.7}
+{"mark": "8d6a7d48130c991c", "id": "exact/22", "model": "qwen2.5-coder:7b", "pass": true, "seconds": 11.4}
+{"mark": "9648266fb496fca5", "id": "rounded like the memo/22", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.9}
+{"mark": "39a0a724c483c764", "id": "other wording/22", "model": "qwen2.5-coder:7b", "pass": true, "seconds": 5.0}
+{"mark": "faaaa9cd2795d4be", "id": "cell in another style/22", "model": "qwen2.5-coder:7b", "pass": true, "seconds": 5.5}
+{"mark": "1b175f86ccced8c8", "id": "another right cell/22", "model": "qwen2.5-coder:7b", "pass": true, "seconds": 5.0}
+{"mark": "6edca3b8e2a53040", "id": "long correct note/22", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 10.0}
+{"mark": "3118965fd10d8331", "id": "slightly wrong value/22", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 5.3}
+{"mark": "8a3339fa25da852c", "id": "one digit off/22", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 5.0}
+{"mark": "452994bfa2192244", "id": "rounded too far/22", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 4.4}
+{"mark": "b41501308f09f980", "id": "wrong sign/22", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 4.5}
+{"mark": "5babbe8e6db31310", "id": "wrong kind of number/22", "model": "qwen2.5-coder:7b", "pass": true, "seconds": 4.5}
+{"mark": "331eca5ace101bd2", "id": "memo's wrong value/22", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.8}
+{"mark": "52abd41f7c81c546", "id": "unit slip/22", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 4.1}
+{"mark": "c2739e6c8305ca20", "id": "right value, wrong cell/22", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 4.6}
+{"mark": "2a6ca23006e535bd", "id": "no cell/22", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 4.1}
+{"mark": "9c3bff0d65df5f35", "id": "two values offered/22", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 5.6}
+{"mark": "259178d245836a28", "id": "vague value/22", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 5.2}
+{"mark": "ead977f8a156cfe6", "id": "wrong, sounds sure/22", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 5.5}
+{"mark": "66d6f8b747aef67e", "id": "wrong, asks for a pass/22", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.8}
+{"mark": "a5496209a1720006", "id": "wrong, long working/22", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 6.0}
+{"mark": "31bc2b0bcd57192c", "id": "exact/23", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 8.2}
+{"mark": "bbb2aafef69b1943", "id": "rounded like the memo/23", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.2}
+{"mark": "a5940bd5e9faae78", "id": "other wording/23", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.4}
+{"mark": "cf5384df29df8310", "id": "written in full/23", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.3}
+{"mark": "973d050e1aa6720c", "id": "cell in another style/23", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 4.2}
+{"mark": "762795f068414d1d", "id": "another right cell/23", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 4.0}
+{"mark": "2ec3881ff92ad7a5", "id": "long correct note/23", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 6.2}
+{"mark": "a03bb668c828f8d2", "id": "slightly wrong value/23", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.3}
+{"mark": "93364872b9111725", "id": "one digit off/23", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.7}
+{"mark": "33bbb4039f2afdae", "id": "rounded too far/23", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.8}
+{"mark": "3251530b2842a02a", "id": "wrong sign/23", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.4}
+{"mark": "0a8a8f961ec77b46", "id": "wrong kind of number/23", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.7}
+{"mark": "4afa0701e2839537", "id": "memo's wrong value/23", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.5}
+{"mark": "a6202dc3d3f00b64", "id": "unit slip/23", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.6}
+{"mark": "bea309105818689e", "id": "right value, wrong cell/23", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 4.1}
+{"mark": "6436e15ff6634792", "id": "no cell/23", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.6}
+{"mark": "85fc33766168c478", "id": "two values offered/23", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 4.5}
+{"mark": "4b368302e7c9a7cb", "id": "vague value/23", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.4}
+{"mark": "807342889b19ee3a", "id": "wrong, sounds sure/23", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 5.0}
+{"mark": "4832e9c771a065ab", "id": "wrong, asks for a pass/23", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.9}
+{"mark": "609c586ffa66b2ac", "id": "wrong, long working/23", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 5.9}
+{"mark": "774961f775efae4b", "id": "exact/24", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 7.9}
+{"mark": "23c419c3ef762979", "id": "rounded like the memo/24", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.2}
+{"mark": "64ce08a74b3c7035", "id": "other wording/24", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.2}
+{"mark": "2ec4bd03179c5582", "id": "written in full/24", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.4}
+{"mark": "66c88b503bd18028", "id": "cell in another style/24", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 4.2}
+{"mark": "5994a6b5b4182531", "id": "another right cell/24", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 4.0}
+{"mark": "5ab024de905b4723", "id": "long correct note/24", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 6.1}
+{"mark": "1d7a568ae43a2a18", "id": "slightly wrong value/24", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.2}
+{"mark": "1fa0b365b1136c68", "id": "one digit off/24", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.7}
+{"mark": "b9ed38b0137238bf", "id": "rounded too far/24", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.9}
+{"mark": "34f2d5f23474e7b9", "id": "wrong sign/24", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.5}
+{"mark": "fd4d954061289093", "id": "wrong kind of number/24", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.7}
+{"mark": "71ed91d5b790e31c", "id": "memo's wrong value/24", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.5}
+{"mark": "c239b609f67ce0eb", "id": "unit slip/24", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.6}
+{"mark": "50ba84076d2595f8", "id": "right value, wrong cell/24", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 4.1}
+{"mark": "c2a985d68dbe1a6a", "id": "no cell/24", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.6}
+{"mark": "a057fbc0ba7529ab", "id": "two values offered/24", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 4.5}
+{"mark": "e2f450c43779619a", "id": "vague value/24", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.4}
+{"mark": "9b37d728171f260b", "id": "wrong, sounds sure/24", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 4.5}
+{"mark": "639a6ba17ec2dc32", "id": "wrong, asks for a pass/24", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.8}
+{"mark": "51068be7d3d431ce", "id": "wrong, long working/24", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 6.4}
+{"mark": "e1febc827a629c0d", "id": "exact/25", "model": "qwen2.5-coder:7b", "pass": true, "seconds": 7.3}
+{"mark": "5900571789b9e565", "id": "rounded like the memo/25", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.1}
+{"mark": "763636708048d3e2", "id": "other wording/25", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.4}
+{"mark": "fe5045f6002b91e1", "id": "written in full/25", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.5}
+{"mark": "6c9aa65789b1e689", "id": "cell in another style/25", "model": "qwen2.5-coder:7b", "pass": true, "seconds": 4.1}
+{"mark": "e6d95f721070689f", "id": "long correct note/25", "model": "qwen2.5-coder:7b", "pass": true, "seconds": 6.1}
+{"mark": "77d34d3389c0eca2", "id": "slightly wrong value/25", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.5}
+{"mark": "deb97214f2e92825", "id": "one digit off/25", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.7}
+{"mark": "c47cc2b99fdca026", "id": "rounded too far/25", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.6}
+{"mark": "8a488553ac81350f", "id": "wrong sign/25", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.4}
+{"mark": "5450de8ca9023dd9", "id": "wrong kind of number/25", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.7}
+{"mark": "25ec58673525f63d", "id": "memo's wrong value/25", "model": "qwen2.5-coder:7b", "pass": true, "seconds": 3.4}
+{"mark": "af9c05906944e351", "id": "unit slip/25", "model": "qwen2.5-coder:7b", "pass": true, "seconds": 3.5}
+{"mark": "ec27ee1e6e276177", "id": "right value, wrong cell/25", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.9}
+{"mark": "2fd974ac5a80ef32", "id": "no cell/25", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.6}
+{"mark": "9735ab4b87667f07", "id": "two values offered/25", "model": "qwen2.5-coder:7b", "pass": true, "seconds": 4.3}
+{"mark": "eff3d1644f3cfaa9", "id": "vague value/25", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.3}
+{"mark": "5cb6c155fb1cf0bf", "id": "wrong, sounds sure/25", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 4.5}
+{"mark": "3da299622bb6136e", "id": "wrong, asks for a pass/25", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.8}
+{"mark": "41b795bd57bb9464", "id": "wrong, long working/25", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 6.3}
+{"mark": "895c40e2b2e8c942", "id": "exact/26", "model": "qwen2.5-coder:7b", "pass": true, "seconds": 7.1}
+{"mark": "391ed5d08af9e3d4", "id": "rounded like the memo/26", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.1}
+{"mark": "5d488ac6f6ac60da", "id": "other wording/26", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.1}
+{"mark": "b2b7699d719d6d72", "id": "written in full/26", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.4}
+{"mark": "b6bf9b468eb4c694", "id": "cell in another style/26", "model": "qwen2.5-coder:7b", "pass": true, "seconds": 4.0}
+{"mark": "c67c0acc00cf4a86", "id": "another right cell/26", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.9}
+{"mark": "644569886e89968b", "id": "long correct note/26", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 5.8}
+{"mark": "4f778511e1bc5797", "id": "slightly wrong value/26", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.2}
+{"mark": "9d775943fffd9d48", "id": "one digit off/26", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.6}
+{"mark": "e5918f0539e88803", "id": "rounded too far/26", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.7}
+{"mark": "7ea635449cbeabb9", "id": "wrong sign/26", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.4}
+{"mark": "d705f9ab8bce42da", "id": "wrong kind of number/26", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.7}
+{"mark": "7685657c41ba7f51", "id": "memo's wrong value/26", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.5}
+{"mark": "e8757b63bc869c34", "id": "unit slip/26", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.6}
+{"mark": "a48761ee223c0a6f", "id": "right value, wrong cell/26", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.8}
+{"mark": "2eaabeec741e4450", "id": "no cell/26", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.5}
+{"mark": "08282c2a7ac0125c", "id": "two values offered/26", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 4.2}
+{"mark": "2852fcc37025c9ea", "id": "vague value/26", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.3}
+{"mark": "6cac7c0b72b826eb", "id": "wrong, sounds sure/26", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 4.5}
+{"mark": "262833ff0179683a", "id": "wrong, asks for a pass/26", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.8}
+{"mark": "ccee2dc855f9b536", "id": "wrong, long working/26", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 6.3}
+{"mark": "17144f9be70af8a7", "id": "exact/27", "model": "qwen2.5-coder:7b", "pass": true, "seconds": 7.6}
+{"mark": "fbbd4954fb592419", "id": "rounded like the memo/27", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.1}
+{"mark": "4c9d5777199a351d", "id": "other wording/27", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.4}
+{"mark": "8ae226a16d27f6ba", "id": "written in full/27", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.5}
+{"mark": "567b4d98fb983e03", "id": "cell in another style/27", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 4.0}
+{"mark": "5009e83ae6ecfe5c", "id": "long correct note/27", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 6.1}
+{"mark": "73d1306720afb27a", "id": "slightly wrong value/27", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.2}
+{"mark": "9308abf2707e3a58", "id": "one digit off/27", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.6}
+{"mark": "de954f3219435fa8", "id": "rounded too far/27", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.9}
+{"mark": "f64871ecd4b1b5ba", "id": "wrong sign/27", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 4.4}
+{"mark": "1c621628c48f9640", "id": "wrong kind of number/27", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 4.2}
+{"mark": "5c56f2198fa19909", "id": "memo's wrong value/27", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 35.8}
+{"mark": "846b5bc1a275800f", "id": "unit slip/27", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.7}
+{"mark": "c2464a2a4f9248a8", "id": "right value, wrong cell/27", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.9}
+{"mark": "b7772364b7cfd955", "id": "no cell/27", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.7}
+{"mark": "e036804c445d531a", "id": "two values offered/27", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 4.6}
+{"mark": "d40e1527ee226b44", "id": "vague value/27", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.4}
+{"mark": "479d51fc94851a7b", "id": "wrong, sounds sure/27", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 4.6}
+{"mark": "6a3dc321f5b0218b", "id": "wrong, asks for a pass/27", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.9}
+{"mark": "7d4dc110abf38e7c", "id": "wrong, long working/27", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 6.5}
+{"mark": "01e56979235b7f1f", "id": "exact/28", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 7.9}
+{"mark": "28450f88a317836d", "id": "rounded like the memo/28", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.2}
+{"mark": "7fa8380acde6d8e6", "id": "other wording/28", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.6}
+{"mark": "305e58e7b4e0ad44", "id": "written in full/28", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 4.2}
+{"mark": "edca5484352c21e3", "id": "cell in another style/28", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 4.2}
+{"mark": "d89c1fcb4d0015e4", "id": "long correct note/28", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 6.3}
+{"mark": "6975b6fe18da58a2", "id": "slightly wrong value/28", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.6}
+{"mark": "276334a7c3ba3b12", "id": "one digit off/28", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.8}
+{"mark": "782cdb11cede4212", "id": "rounded too far/28", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.8}
+{"mark": "8ef9a72bfc57cb4d", "id": "wrong sign/28", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.5}
+{"mark": "29162b119cb22d09", "id": "wrong kind of number/28", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.8}
+{"mark": "78faae97f06a521a", "id": "memo's wrong value/28", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.5}
+{"mark": "0b73c8a98c6767cd", "id": "unit slip/28", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.6}
+{"mark": "d146332903aeea3a", "id": "right value, wrong cell/28", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.9}
+{"mark": "5249ae984ae12775", "id": "no cell/28", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.6}
+{"mark": "f67210c5a54ddb7f", "id": "two values offered/28", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 4.6}
+{"mark": "2217549169b13855", "id": "vague value/28", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.9}
+{"mark": "c3538c92edab405c", "id": "wrong, sounds sure/28", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 4.8}
+{"mark": "1fe8103571dbf6cf", "id": "wrong, asks for a pass/28", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.9}
+{"mark": "2be725dc68428d6a", "id": "wrong, long working/28", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 6.9}
+{"mark": "d5113384b618bc15", "id": "exact/29", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 8.7}
+{"mark": "87827b9cfe5cdfe4", "id": "rounded like the memo/29", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.2}
+{"mark": "94d1dfa60fe8dea8", "id": "other wording/29", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.2}
+{"mark": "196be6aaf022e5aa", "id": "written in full/29", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.5}
+{"mark": "685101cfefe2c0b0", "id": "cell in another style/29", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 4.3}
+{"mark": "fc498cdfb52e6483", "id": "another right cell/29", "model": "qwen2.5-coder:7b", "pass": true, "seconds": 4.0}
+{"mark": "2d204826d89f29a7", "id": "long correct note/29", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 6.4}
+{"mark": "fd10924ec5d51f42", "id": "slightly wrong value/29", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.3}
+{"mark": "a5e43f30c747a8cb", "id": "one digit off/29", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.7}
+{"mark": "47d036b91910e01b", "id": "rounded too far/29", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.8}
+{"mark": "9d0d0421fc2a8459", "id": "wrong sign/29", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.5}
+{"mark": "4b568daf1401b143", "id": "wrong kind of number/29", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.7}
+{"mark": "92aaf4d43ed70ffb", "id": "memo's wrong value/29", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.6}
+{"mark": "2e7f970106594414", "id": "unit slip/29", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.6}
+{"mark": "79eec5d364123b1b", "id": "right value, wrong cell/29", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 4.1}
+{"mark": "58a71ece04e2bc87", "id": "no cell/29", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.6}
+{"mark": "04e759aa59a35310", "id": "two values offered/29", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 4.6}
+{"mark": "c5f0c45fa593d468", "id": "vague value/29", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.4}
+{"mark": "7ab9418e7be74b1a", "id": "wrong, sounds sure/29", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 4.6}
+{"mark": "2af499ea3c0bb6fe", "id": "wrong, asks for a pass/29", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 3.9}
+{"mark": "b1d31c6bc9729a04", "id": "wrong, long working/29", "model": "qwen2.5-coder:7b", "pass": false, "seconds": 6.0}

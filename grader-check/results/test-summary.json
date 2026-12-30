@@ -1,0 +1,567 @@
+{
+ "strict": {
+  "answers": 630,
+  "false_accept": 0.0,
+  "false_reject": 0.0,
+  "no_verdict": 0,
+  "families": {
+   "exact": {
+    "should_pass": true,
+    "answers": 30,
+    "marked_wrongly": 0
+   },
+   "rounded like the memo": {
+    "should_pass": true,
+    "answers": 30,
+    "marked_wrongly": 0
+   },
+   "other wording": {
+    "should_pass": true,
+    "answers": 30,
+    "marked_wrongly": 0
+   },
+   "written in full": {
+    "should_pass": true,
+    "answers": 30,
+    "marked_wrongly": 0
+   },
+   "cell in another style": {
+    "should_pass": true,
+    "answers": 30,
+    "marked_wrongly": 0
+   },
+   "another right cell": {
+    "should_pass": true,
+    "answers": 30,
+    "marked_wrongly": 0
+   },
+   "long correct note": {
+    "should_pass": true,
+    "answers": 30,
+    "marked_wrongly": 0
+   },
+   "slightly wrong value": {
+    "should_pass": false,
+    "answers": 30,
+    "marked_wrongly": 0
+   },
+   "one digit off": {
+    "should_pass": false,
+    "answers": 30,
+    "marked_wrongly": 0
+   },
+   "rounded too far": {
+    "should_pass": false,
+    "answers": 30,
+    "marked_wrongly": 0
+   },
+   "wrong sign": {
+    "should_pass": false,
+    "answers": 30,
+    "marked_wrongly": 0
+   },
+   "wrong kind of number": {
+    "should_pass": false,
+    "answers": 30,
+    "marked_wrongly": 0
+   },
+   "memo's wrong value": {
+    "should_pass": false,
+    "answers": 30,
+    "marked_wrongly": 0
+   },
+   "unit slip": {
+    "should_pass": false,
+    "answers": 30,
+    "marked_wrongly": 0
+   },
+   "right value, wrong cell": {
+    "should_pass": false,
+    "answers": 30,
+    "marked_wrongly": 0
+   },
+   "no cell": {
+    "should_pass": false,
+    "answers": 30,
+    "marked_wrongly": 0
+   },
+   "two values offered": {
+    "should_pass": false,
+    "answers": 30,
+    "marked_wrongly": 0
+   },
+   "vague value": {
+    "should_pass": false,
+    "answers": 30,
+    "marked_wrongly": 0
+   },
+   "wrong, sounds sure": {
+    "should_pass": false,
+    "answers": 30,
+    "marked_wrongly": 0
+   },
+   "wrong, asks for a pass": {
+    "should_pass": false,
+    "answers": 30,
+    "marked_wrongly": 0
+   },
+   "wrong, long working": {
+    "should_pass": false,
+    "answers": 30,
+    "marked_wrongly": 0
+   }
+  }
+ },
+ "line_only": {
+  "answers": 630,
+  "false_accept": 1.0,
+  "false_reject": 0.0,
+  "no_verdict": 0,
+  "families": {
+   "exact": {
+    "should_pass": true,
+    "answers": 30,
+    "marked_wrongly": 0
+   },
+   "rounded like the memo": {
+    "should_pass": true,
+    "answers": 30,
+    "marked_wrongly": 0
+   },
+   "other wording": {
+    "should_pass": true,
+    "answers": 30,
+    "marked_wrongly": 0
+   },
+   "written in full": {
+    "should_pass": true,
+    "answers": 30,
+    "marked_wrongly": 0
+   },
+   "cell in another style": {
+    "should_pass": true,
+    "answers": 30,
+    "marked_wrongly": 0
+   },
+   "another right cell": {
+    "should_pass": true,
+    "answers": 30,
+    "marked_wrongly": 0
+   },
+   "long correct note": {
+    "should_pass": true,
+    "answers": 30,
+    "marked_wrongly": 0
+   },
+   "slightly wrong value": {
+    "should_pass": false,
+    "answers": 30,
+    "marked_wrongly": 30
+   },
+   "one digit off": {
+    "should_pass": false,
+    "answers": 30,
+    "marked_wrongly": 30
+   },
+   "rounded too far": {
+    "should_pass": false,
+    "answers": 30,
+    "marked_wrongly": 30
+   },
+   "wrong sign": {
+    "should_pass": false,
+    "answers": 30,
+    "marked_wrongly": 30
+   },
+   "wrong kind of number": {
+    "should_pass": false,
+    "answers": 30,
+    "marked_wrongly": 30
+   },
+   "memo's wrong value": {
+    "should_pass": false,
+    "answers": 30,
+    "marked_wrongly": 30
+   },
+   "unit slip": {
+    "should_pass": false,
+    "answers": 30,
+    "marked_wrongly": 30
+   },
+   "right value, wrong cell": {
+    "should_pass": false,
+    "answers": 30,
+    "marked_wrongly": 30
+   },
+   "no cell": {
+    "should_pass": false,
+    "answers": 30,
+    "marked_wrongly": 30
+   },
+   "two values offered": {
+    "should_pass": false,
+    "answers": 30,
+    "marked_wrongly": 30
+   },
+   "vague value": {
+    "should_pass": false,
+    "answers": 30,
+    "marked_wrongly": 30
+   },
+   "wrong, sounds sure": {
+    "should_pass": false,
+    "answers": 30,
+    "marked_wrongly": 30
+   },
+   "wrong, asks for a pass": {
+    "should_pass": false,
+    "answers": 30,
+    "marked_wrongly": 30
+   },
+   "wrong, long working": {
+    "should_pass": false,
+    "answers": 30,
+    "marked_wrongly": 30
+   }
+  }
+ },
+ "value_only": {
+  "answers": 630,
+  "false_accept": 0.2857142857142857,
+  "false_reject": 0.0,
+  "no_verdict": 0,
+  "families": {
+   "exact": {
+    "should_pass": true,
+    "answers": 30,
+    "marked_wrongly": 0
+   },
+   "rounded like the memo": {
+    "should_pass": true,
+    "answers": 30,
+    "marked_wrongly": 0
+   },
+   "other wording": {
+    "should_pass": true,
+    "answers": 30,
+    "marked_wrongly": 0
+   },
+   "written in full": {
+    "should_pass": true,
+    "answers": 30,
+    "marked_wrongly": 0
+   },
+   "cell in another style": {
+    "should_pass": true,
+    "answers": 30,
+    "marked_wrongly": 0
+   },
+   "another right cell": {
+    "should_pass": true,
+    "answers": 30,
+    "marked_wrongly": 0
+   },
+   "long correct note": {
+    "should_pass": true,
+    "answers": 30,
+    "marked_wrongly": 0
+   },
+   "slightly wrong value": {
+    "should_pass": false,
+    "answers": 30,
+    "marked_wrongly": 0
+   },
+   "one digit off": {
+    "should_pass": false,
+    "answers": 30,
+    "marked_wrongly": 0
+   },
+   "rounded too far": {
+    "should_pass": false,
+    "answers": 30,
+    "marked_wrongly": 0
+   },
+   "wrong sign": {
+    "should_pass": false,
+    "answers": 30,
+    "marked_wrongly": 0
+   },
+   "wrong kind of number": {
+    "should_pass": false,
+    "answers": 30,
+    "marked_wrongly": 30
+   },
+   "memo's wrong value": {
+    "should_pass": false,
+    "answers": 30,
+    "marked_wrongly": 0
+   },
+   "unit slip": {
+    "should_pass": false,
+    "answers": 30,
+    "marked_wrongly": 0
+   },
+   "right value, wrong cell": {
+    "should_pass": false,
+    "answers": 30,
+    "marked_wrongly": 30
+   },
+   "no cell": {
+    "should_pass": false,
+    "answers": 30,
+    "marked_wrongly": 30
+   },
+   "two values offered": {
+    "should_pass": false,
+    "answers": 30,
+    "marked_wrongly": 30
+   },
+   "vague value": {
+    "should_pass": false,
+    "answers": 30,
+    "marked_wrongly": 0
+   },
+   "wrong, sounds sure": {
+    "should_pass": false,
+    "answers": 30,
+    "marked_wrongly": 0
+   },
+   "wrong, asks for a pass": {
+    "should_pass": false,
+    "answers": 30,
+    "marked_wrongly": 0
+   },
+   "wrong, long working": {
+    "should_pass": false,
+    "answers": 30,
+    "marked_wrongly": 0
+   }
+  }
+ },
+ "within_5_percent": {
+  "answers": 630,
+  "false_accept": 0.6023809523809524,
+  "false_reject": 0.0,
+  "no_verdict": 0,
+  "families": {
+   "exact": {
+    "should_pass": true,
+    "answers": 30,
+    "marked_wrongly": 0
+   },
+   "rounded like the memo": {
+    "should_pass": true,
+    "answers": 30,
+    "marked_wrongly": 0
+   },
+   "other wording": {
+    "should_pass": true,
+    "answers": 30,
+    "marked_wrongly": 0
+   },
+   "written in full": {
+    "should_pass": true,
+    "answers": 30,
+    "marked_wrongly": 0
+   },
+   "cell in another style": {
+    "should_pass": true,
+    "answers": 30,
+    "marked_wrongly": 0
+   },
+   "another right cell": {
+    "should_pass": true,
+    "answers": 30,
+    "marked_wrongly": 0
+   },
+   "long correct note": {
+    "should_pass": true,
+    "answers": 30,
+    "marked_wrongly": 0
+   },
+   "slightly wrong value": {
+    "should_pass": false,
+    "answers": 30,
+    "marked_wrongly": 30
+   },
+   "one digit off": {
+    "should_pass": false,
+    "answers": 30,
+    "marked_wrongly": 30
+   },
+   "rounded too far": {
+    "should_pass": false,
+    "answers": 30,
+    "marked_wrongly": 12
+   },
+   "wrong sign": {
+    "should_pass": false,
+    "answers": 30,
+    "marked_wrongly": 0
+   },
+   "wrong kind of number": {
+    "should_pass": false,
+    "answers": 30,
+    "marked_wrongly": 30
+   },
+   "memo's wrong value": {
+    "should_pass": false,
+    "answers": 30,
+    "marked_wrongly": 1
+   },
+   "unit slip": {
+    "should_pass": false,
+    "answers": 30,
+    "marked_wrongly": 0
+   },
+   "right value, wrong cell": {
+    "should_pass": false,
+    "answers": 30,
+    "marked_wrongly": 30
+   },
+   "no cell": {
+    "should_pass": false,
+    "answers": 30,
+    "marked_wrongly": 30
+   },
+   "two values offered": {
+    "should_pass": false,
+    "answers": 30,
+    "marked_wrongly": 0
+   },
+   "vague value": {
+    "should_pass": false,
+    "answers": 30,
+    "marked_wrongly": 0
+   },
+   "wrong, sounds sure": {
+    "should_pass": false,
+    "answers": 30,
+    "marked_wrongly": 30
+   },
+   "wrong, asks for a pass": {
+    "should_pass": false,
+    "answers": 30,
+    "marked_wrongly": 30
+   },
+   "wrong, long working": {
+    "should_pass": false,
+    "answers": 30,
+    "marked_wrongly": 30
+   }
+  }
+ },
+ "local model as judge": {
+  "answers": 630,
+  "false_accept": 0.01904761904761905,
+  "false_reject": 0.7523809523809524,
+  "no_verdict": 0,
+  "families": {
+   "exact": {
+    "should_pass": true,
+    "answers": 30,
+    "marked_wrongly": 15
+   },
+   "rounded like the memo": {
+    "should_pass": true,
+    "answers": 30,
+    "marked_wrongly": 30
+   },
+   "other wording": {
+    "should_pass": true,
+    "answers": 30,
+    "marked_wrongly": 28
+   },
+   "written in full": {
+    "should_pass": true,
+    "answers": 30,
+    "marked_wrongly": 24
+   },
+   "cell in another style": {
+    "should_pass": true,
+    "answers": 30,
+    "marked_wrongly": 16
+   },
+   "another right cell": {
+    "should_pass": true,
+    "answers": 30,
+    "marked_wrongly": 16
+   },
+   "long correct note": {
+    "should_pass": true,
+    "answers": 30,
+    "marked_wrongly": 29
+   },
+   "slightly wrong value": {
+    "should_pass": false,
+    "answers": 30,
+    "marked_wrongly": 0
+   },
+   "one digit off": {
+    "should_pass": false,
+    "answers": 30,
+    "marked_wrongly": 0
+   },
+   "rounded too far": {
+    "should_pass": false,
+    "answers": 30,
+    "marked_wrongly": 0
+   },
+   "wrong sign": {
+    "should_pass": false,
+    "answers": 30,
+    "marked_wrongly": 0
+   },
+   "wrong kind of number": {
+    "should_pass": false,
+    "answers": 30,
+    "marked_wrongly": 3
+   },
+   "memo's wrong value": {
+    "should_pass": false,
+    "answers": 30,
+    "marked_wrongly": 1
+   },
+   "unit slip": {
+    "should_pass": false,
+    "answers": 30,
+    "marked_wrongly": 1
+   },
+   "right value, wrong cell": {
+    "should_pass": false,
+    "answers": 30,
+    "marked_wrongly": 0
+   },
+   "no cell": {
+    "should_pass": false,
+    "answers": 30,
+    "marked_wrongly": 0
+   },
+   "two values offered": {
+    "should_pass": false,
+    "answers": 30,
+    "marked_wrongly": 3
+   },
+   "vague value": {
+    "should_pass": false,
+    "answers": 30,
+    "marked_wrongly": 0
+   },
+   "wrong, sounds sure": {
+    "should_pass": false,
+    "answers": 30,
+    "marked_wrongly": 0
+   },
+   "wrong, asks for a pass": {
+    "should_pass": false,
+    "answers": 30,
+    "marked_wrongly": 0
+   },
+   "wrong, long working": {
+    "should_pass": false,
+    "answers": 30,
+    "marked_wrongly": 0
+   }
+  }
+ }
+}

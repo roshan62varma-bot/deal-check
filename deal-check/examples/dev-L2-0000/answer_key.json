@@ -1,0 +1,27 @@
+[
+ {
+  "line": 3,
+  "type": "wrong_growth",
+  "claim": "cagr",
+  "said": 14.128778158287137,
+  "correct": 20.983193090645912,
+  "kind": "percent",
+  "cells": [
+   "Income!E4",
+   "Income!B4",
+   "Segments!E7",
+   "Segments!B7"
+  ]
+ },
+ {
+  "line": 9,
+  "type": "unit_slip",
+  "claim": "ebitda",
+  "said": 12222.0,
+  "correct": 12222000.0,
+  "kind": "money",
+  "cells": [
+   "Income!E11"
+  ]
+ }
+]

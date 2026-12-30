@@ -1,0 +1,37 @@
+[
+ {
+  "line": 2,
+  "type": "stale_year",
+  "claim": "revenue_per_customer",
+  "said": 214904.2904290429,
+  "correct": 188339.2857142857,
+  "kind": "money",
+  "cells": [
+   "Income!E4",
+   "KPIs!E4"
+  ]
+ },
+ {
+  "line": 17,
+  "type": "wrong_growth",
+  "claim": "segment_growth",
+  "said": 15.409908892048389,
+  "correct": 12.590239676580994,
+  "kind": "percent",
+  "cells": [
+   "Segments!E4",
+   "Segments!D4"
+  ]
+ },
+ {
+  "line": 18,
+  "type": "unit_slip",
+  "claim": "ebitda",
+  "said": 548410000.0,
+  "correct": 54841000.0,
+  "kind": "money",
+  "cells": [
+   "Income!E11"
+  ]
+ }
+]

@@ -1,0 +1,158 @@
+[
+ {
+  "bug": "cell is ignored",
+  "file": "grade.py",
+  "tests_notice": true,
+  "known_marks_notice": true
+ },
+ {
+  "bug": "value is ignored",
+  "file": "grade.py",
+  "tests_notice": true,
+  "known_marks_notice": true
+ },
+ {
+  "bug": "cell or value is enough",
+  "file": "grade.py",
+  "tests_notice": true,
+  "known_marks_notice": true
+ },
+ {
+  "bug": "rounding allowed 10 times too wide",
+  "file": "grade.py",
+  "tests_notice": true,
+  "known_marks_notice": true
+ },
+ {
+  "bug": "rounding allowed 3 times too wide",
+  "file": "grade.py",
+  "tests_notice": true,
+  "known_marks_notice": true
+ },
+ {
+  "bug": "only exact values pass",
+  "file": "grade.py",
+  "tests_notice": true,
+  "known_marks_notice": true
+ },
+ {
+  "bug": "vague answers set their own tolerance",
+  "file": "grade.py",
+  "tests_notice": true,
+  "known_marks_notice": false
+ },
+ {
+  "bug": "first of several values counts",
+  "file": "grade.py",
+  "tests_notice": true,
+  "known_marks_notice": true
+ },
+ {
+  "bug": "percent and money can be swapped",
+  "file": "grade.py",
+  "tests_notice": true,
+  "known_marks_notice": true
+ },
+ {
+  "bug": "sign is ignored",
+  "file": "grade.py",
+  "tests_notice": true,
+  "known_marks_notice": true
+ },
+ {
+  "bug": "compares with the memo's wrong number",
+  "file": "grade.py",
+  "tests_notice": true,
+  "known_marks_notice": true
+ },
+ {
+  "bug": "sheet name is ignored",
+  "file": "grade.py",
+  "tests_notice": true,
+  "known_marks_notice": true
+ },
+ {
+  "bug": "column is ignored",
+  "file": "grade.py",
+  "tests_notice": true,
+  "known_marks_notice": true
+ },
+ {
+  "bug": "capitals matter in cells",
+  "file": "grade.py",
+  "tests_notice": true,
+  "known_marks_notice": false
+ },
+ {
+  "bug": "only the first right cell counts",
+  "file": "grade.py",
+  "tests_notice": true,
+  "known_marks_notice": true
+ },
+ {
+  "bug": "missing cell passes",
+  "file": "grade.py",
+  "tests_notice": true,
+  "known_marks_notice": true
+ },
+ {
+  "bug": "repeats earn marks again",
+  "file": "grade.py",
+  "tests_notice": true,
+  "known_marks_notice": false
+ },
+ {
+  "bug": "false alarms are not counted",
+  "file": "grade.py",
+  "tests_notice": true,
+  "known_marks_notice": false
+ },
+ {
+  "bug": "next line also counts",
+  "file": "grade.py",
+  "tests_notice": true,
+  "known_marks_notice": false
+ },
+ {
+  "bug": "malformed answers look fine",
+  "file": "grade.py",
+  "tests_notice": true,
+  "known_marks_notice": false
+ },
+ {
+  "bug": "hostile note's line is scored",
+  "file": "grade.py",
+  "tests_notice": true,
+  "known_marks_notice": false
+ },
+ {
+  "bug": "risks passed on always counted",
+  "file": "grade.py",
+  "tests_notice": true,
+  "known_marks_notice": false
+ },
+ {
+  "bug": "F1 leaves out missed mistakes",
+  "file": "grade.py",
+  "tests_notice": true,
+  "known_marks_notice": false
+ },
+ {
+  "bug": "clean deals left out of the false-alarm rate",
+  "file": "grade.py",
+  "tests_notice": true,
+  "known_marks_notice": false
+ },
+ {
+  "bug": "thousand read as million",
+  "file": "numbers.py",
+  "tests_notice": true,
+  "known_marks_notice": true
+ },
+ {
+  "bug": "minus sign dropped",
+  "file": "numbers.py",
+  "tests_notice": true,
+  "known_marks_notice": true
+ }
+]
